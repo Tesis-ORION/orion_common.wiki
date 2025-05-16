@@ -1,151 +1,173 @@
+# Building ORION 1.3.2
+
+Here you can find the collection of resources to build your own ORION robot:
+
+- [Materials]().
+- [Recommendations]().
+- [Steps for construction]().
+- [Results]().
+- [Additional notes]().
+
+## Materials
+
+## Recomendations
+
+1. It is recommended to use screws for bristol wrenches, as the project is intended to allow modifications this type of screw is better in preventing wear and tear of the head.
+2. It is recommended the usage of washers as the materials recommended for the project are MDF (wood) and PLA (or other polimeric materials for 3D printing).
+
+## Steps for construction
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 001</b>
-  <p>Info...</p>
+  <p>Prepare a complete plate on your workspace</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P001.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 002</b>
-  <p>Info...</p>
+  <p>Search for the DC motor supports, eight M3 x 10 mm socket head screws, eight M3 nuts and eight M3 flat washers. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P002.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 003</b>
-  <p>Info...</p>
+  <p>With the help of pliers and a bristol wrench, install the first motor support as shown in the image below. Make sure to tighten the screws strong enough to prevent vibrations as this can lead to fails with the movement of the robot.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P003.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 004</b>
-  <p>Info...</p>
+  <p>Repeat the previous step on the other side to install the second motor support, again check if the screws are tight</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P004.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 005</b>
-  <p>Info...</p>
+  <p>Prepare the DC motors and the four M3 x 5 mm screw recommended for the vendor to install the motors</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P005.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 006</b>
-  <p>Info...</p>
+  <p>With the help of a screwdriver, tighten the motor screws and place the motor. Make sure that the cable ribbon aims to the center of the robot.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P006.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 007</b>
-  <p>Info...</p>
+  <p>Repeat the motor installation on the other side.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P007.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 008</b>
-  <p>Info...</p>
+  <p>Prepare two hex coupling for the DC motors, make sure they come with both of the prisioners that are required for ensuring the motor transmission to the wheel.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P008.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 009</b>
-  <p>Info...</p>
+  <p>Place the coupling and tighten the prisioners, check that one of the prisioners is placed in a way it can press strong enough the flat side of the shaft.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P009.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 010</b>
-  <p>Info...</p>
+  <p>Repeat the process to the motor on the other side.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P010.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 011</b>
-  <p>Info...</p>
+  <p>Prepare the wheels (if the ring and the neumatic comes separated, make sure to join them before proceding) and a M4 x 6 mm screw.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P011.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 012</b>
-  <p>Info...</p>
+  <p>Install the wheel so it matches the form of the coupling, then with the help of a bristol wrench, put the M4 x 6 mm screw and tighten it.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P012.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 013</b>
-  <p>Info...</p>
+  <p>Repeat the process for the other wheel, and you should be done with the DC motors. If you prefer so, you can test the motors after the installation to check everything is fine.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P013.jpg" width="400"/><br/>
 </div>
+
+If you want you check the connections of the motors, you can go to [DC Motor JGA25-371 datasheet](https://people.ece.ubc.ca/~eng-services/files/courses/elec391-data_sheets/MOT4-info.pdf)
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 014</b>
-  <p>Info...</p>
+  <p>Let's move on to the caster wheel, prepare your 1" caster wheel, four M4 hex standoffs female-male (better if they are not plastic), four M4 x 6 mm socket head screws, four M4 nuts, four M4 lock washers and four M4 flat washers. There is the possibility to exchange the M4 components into M3 if you do not have them. However, this implies to double up the number of flat washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P014.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 015</b>
-  <p>Info...</p>
+  <p>Start by adding the M4 x 6mm screws and the M4 flat washers to the spaces shown in the image below. Then, incorporate the hex spacers, tighten as strong as you can as this is one of the components that vibrate the most. If you are using M3 screws, it is recommended to add the flat washers on both sides.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P015.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 016</b>
-  <p>Info...</p>
+  <p>Add the caster wheel, and then add the lock washers and the nuts, tighten with the help of flinchers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P016.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 017</b>
-  <p>Info...</p>
+  <p>Prepare the motor driver, four M3 hex standoff female-male x 10 mm, four M3 flat washers, four M3 nuts and four M3 x 5 mm socket head screws.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P017.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 018</b>
-  <p>Info...</p>
+  <p>Add the standoffs of the driver as shown in the image below. Consider adding the flat washers and nuts on the opposite side of the base.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P018.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 019</b>
-  <p>Info...</p>
+  <p>Install the driver, make sure the heat sink aims to the external side of the robot and then tighten strong.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P019.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 020</b>
-  <p>Info...</p>
+  <p>Prepare the energy regulator, the regulator support, four M3 round spacers x 5mm, six M3 nuts, six M3 washers, four M3 x 12 mm socket head screws and two M3 x 10 mm socket head screws. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P020.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 021</b>
-  <p>Info...</p>
+  <p>Install the regulator support by using the hollows showed in the image below and adding the M3 x 10 mm screws with the nut and washer properly.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P021.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 022</b>
-  <p>Info...</p>
+  <p>Add the regulator by connecting it to the spacers, and then passing the M3 x 12 mm screw through, finally attaching them with the screw and nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P022.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 023</b>
-  <p>Info...</p>
+  <p>Prepare six M3 hex standoffs female-male x 10 mm, six M3 flat washers and six M3 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P023.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 024</b>
-  <p>Info...</p>
+  <p>Add the spacers to the hollows specified in the image below, this will serve for the support of the battery stack elements.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P024.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 025</b>
-  <p>Info...</p>
+  <p>Put the car aside and let's prepare the spacers, prepare a 10 x 80 custom spacer with four M3 nuts, also consider a hammer and flinches.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P025.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 026</b>
-  <p>Info...</p>
+  <p>With the help of the flinchers, insert one M3 nut on the base lateral slots. If it doesn't fit due to tolerance issues, you can heat the nut a little and then place it. Be careful with this process.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P026.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 027</b>
-  <p>Info...</p>
+  <p>Then, hit the nut with the hammer until it comes inside. Make sure to follow the position of the nut specified in the photo below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P027.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 028</b>
-  <p>Info...</p>
+  <p>Do not worry if it comes in and it doesn't match the hollow, just make sure it is in the correct position and follow to the next step.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P028.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 029</b>
-  <p>Info...</p>
+  <p>By using thinner flinches, push more the nut until it matches the hollow. You can check by passing a screw and try to tighten, if it doesn't tight check the match of the hollow.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P029.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 030</b>
-  <p>Info...</p>
+  <p>Repeat steps 26, 27, 28 and 29 with nuts on the other edges as shown in the image below. We do not need to fill the eight hollows, they are back up in case you break one of the other slots. You will have to complete sixteen (16) spacers, to follow to step 31 you can just to four but remember you will requiere the other twelve spacers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P030.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
