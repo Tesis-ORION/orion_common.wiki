@@ -172,107 +172,107 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 031</b>
-  <p>Info...</p>
+  <p>Prepare four spacers, four M4 x 12 mm socket head screw, four flat washers and four M4 scres, also it is recommended to use a Bristol wrench alone as shown in the picture below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P031.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 032</b>
-  <p>Info...</p>
+  <p>Insert the M4 x 12 mm screw in the down part of the spacer, take advantage of the Bristol wrench and then rotate the spacer with the key inside in order to tighten the washer and nut as shown below. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P032.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 033</b>
-  <p>Info...</p>
+  <p>Repeat the previous step for the four corners of the robot</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P033.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 034</b>
-  <p>Info...</p>
+  <p>Invert the robot position, and connect the cables of the motors.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P034.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 035</b>
-  <p>Info...</p>
+  <p>Select the power cables of the motor and connect them as shown in the image. If you prefer to change the order of the cables, remember to keep this in mind when checking the PlatformIO codes, the motor pin selection and which is the forward/backward port.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P035.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 036</b>
-  <p>Info...</p>
+  <p>Prepare the 3 state switch, disassemble the nuts and indicator, and also search for the wall batteries piece.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P036.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 037</b>
-  <p>Info...</p>
+  <p>Insert the 3 state switch as illustrated below. If the space isn't enough, use a sanding paper to make sure it enters properly.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P037.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 038</b>
-  <p>Info...</p>
+  <p>Add the first nut and tighten it with the help of pliers</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P038.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 039</b>
-  <p>Info...</p>
+  <p>Then add the state indicator and the plain washer.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P039.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 040</b>
-  <p>Info...</p>
+  <p>Add the second nut, and secure the components inserted on the previous step. Then insert the protection foam of the switch.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P040.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 041</b>
-  <p>Info...</p>
+  <p>Put the wall we just mounted to a side, and prepare the next components: 6 18650 batteries, 2 battery holders (x3), a BMS module for 18650 batteries with capacity of 20 A, cable, tin (or solder), wire strippers and soldering iron.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P041.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 042</b>
-  <p>Info...</p>
+  <p>Start the soldering iron, clean it and prepare your workspace. It is recommended to use tin with flux included.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P042.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 043</b>
-  <p>Info...</p>
+  <p>Also, prepare the battery holder support plate, four M3 x 10 mm, four M3 nuts and four M3 washers, they will be used to position the battery holders.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P043.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 044</b>
-  <p>Info...</p>
+  <p>Place the battery holders over the support and use the M3 x 10, nuts and washers to maintain it in its position with the help of a Bristol wrench.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P044.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 045</b>
-  <p>Info...</p>
+  <p>Using a wire stripper prepare 6 cables of 10 cm, they will be used as the bridges for the BMS.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P045.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 046</b>
-  <p>Info...</p>
+  <p>Make the connections on the points of 0V, 3.7-4.2V, 7.4-8.4V and 11.1-12.6V by using the soldering iron and tin. Do not forget to wear a face mask for this purposes. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P046.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 047</b>
-  <p>Info...</p>
+  <p>Connect the 0V point or ground of the batteries to the port specified in the picture below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P047.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 048</b>
-  <p>Info...</p>
+  <p>Proceed to weld the 4.2 connector with the cables that come from the 3.7-4.2V section of the battery holder.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P048.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 049</b>
-  <p>Info...</p>
+  <p>Do the same process for the other two positions, so this will achieve to generate the bridge of two parallels of 3 series of 18650 batteries.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P049.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 050</b>
-  <p>Info...</p>
+  <p>Weld the output (+/-) ports of the BMS, this allow us to input energy to the batteries when charging but also generate an output for our robot, the state will depend on the 3 state switch used below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P050.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 051</b>
-  <p>Info...</p>
+  <p>Add protection to the connection in order to prevent electrical issues.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P051.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
