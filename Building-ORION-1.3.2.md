@@ -10,10 +10,10 @@ Here you can find the collection of resources to build your own ORION robot:
 
 ## Materials
 
-## Recomendations
+## Recommendations
 
-1. It is recommended to use screws for bristol wrenches, as the project is intended to allow modifications this type of screw is better in preventing wear and tear of the head.
-2. It is recommended the usage of washers as the materials recommended for the project are MDF (wood) and PLA (or other polimeric materials for 3D printing).
+1. It is recommended to use screws for Bristol wrenches, as the project is intended to allow modifications this type of screw is better in preventing wear and tear of the head.
+2. It is recommended the usage of washers as the materials recommended for the project are MDF (wood) and PLA (or other polymeric materials for 3D printing).
 
 ## Steps for construction
 
@@ -29,7 +29,7 @@ Here you can find the collection of resources to build your own ORION robot:
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 003</b>
-  <p>With the help of pliers and a bristol wrench, install the first motor support as shown in the image below. Make sure to tighten the screws strong enough to prevent vibrations as this can lead to fails with the movement of the robot.</p>
+  <p>With the help of pliers and a Bristol wrench, install the first motor support as shown in the image below. Make sure to tighten the screws strong enough to prevent vibrations as this can lead to fails with the movement of the robot.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P003.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -54,12 +54,12 @@ Here you can find the collection of resources to build your own ORION robot:
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 008</b>
-  <p>Prepare two hex coupling for the DC motors, make sure they come with both of the prisioners that are required for ensuring the motor transmission to the wheel.</p>
+  <p>Prepare two hex coupling for the DC motors, make sure they come with both of the prisoners that are required for ensuring the motor transmission to the wheel.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P008.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 009</b>
-  <p>Place the coupling and tighten the prisioners, check that one of the prisioners is placed in a way it can press strong enough the flat side of the shaft.</p>
+  <p>Place the coupling and tighten the prisoners, check that one of the prisoners is placed in a way it can press strong enough the flat side of the shaft.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P009.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -69,12 +69,12 @@ Here you can find the collection of resources to build your own ORION robot:
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 011</b>
-  <p>Prepare the wheels (if the ring and the neumatic comes separated, make sure to join them before proceding) and a M4 x 6 mm screw.</p>
+  <p>Prepare the wheels (if the ring and the pneumatic comes separated, make sure to join them before proceeding) and a M4 x 6 mm screw.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P011.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 012</b>
-  <p>Install the wheel so it matches the form of the coupling, then with the help of a bristol wrench, put the M4 x 6 mm screw and tighten it.</p>
+  <p>Install the wheel so it matches the form of the coupling, then with the help of a Bristol wrench, put the M4 x 6 mm screw and tighten it.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P012.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -92,12 +92,12 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 015</b>
-  <p>Start by adding the M4 x 6mm screws and the M4 flat washers to the spaces shown in the image below. Then, incorporate the hex spacers, tighten as strong as you can as this is one of the components that vibrate the most. If you are using M3 screws, it is recommended to add the flat washers on both sides.</p>
+  <p>Start by adding the M4 x 6 mm screws and the M4 flat washers to the spaces shown in the image below. Then, incorporate the hex spacers, tighten as strong as you can as this is one of the components that vibrate the most. If you are using M3 screws, it is recommended to add the flat washers on both sides.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P015.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 016</b>
-  <p>Add the caster wheel, and then add the lock washers and the nuts, tighten with the help of flinchers.</p>
+  <p>Add the caster wheel, and then add the lock washers and the nuts, tighten with the help of flinches.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P016.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -117,7 +117,7 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 020</b>
-  <p>Prepare the energy regulator, the regulator support, four M3 round spacers x 5mm, six M3 nuts, six M3 washers, four M3 x 12 mm socket head screws and two M3 x 10 mm socket head screws. </p>
+  <p>Prepare the energy regulator, the regulator support, four M3 round spacers x 5 mm, six M3 nuts, six M3 washers, four M3 x 12 mm socket head screws and two M3 x 10 mm socket head screws. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P020.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -147,7 +147,7 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 026</b>
-  <p>With the help of the flinchers, insert one M3 nut on the base lateral slots. If it doesn't fit due to tolerance issues, you can heat the nut a little and then place it. Be careful with this process.</p>
+  <p>With the help of the flinches, insert one M3 nut on the base lateral slots. If it doesn't fit due to tolerance issues, you can heat the nut a little and then place it. Be careful with this process.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P026.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -167,12 +167,12 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 030</b>
-  <p>Repeat steps 26, 27, 28 and 29 with nuts on the other edges as shown in the image below. We do not need to fill the eight hollows, they are back up in case you break one of the other slots. You will have to complete sixteen (16) spacers, to follow to step 31 you can just to four but remember you will requiere the other twelve spacers.</p>
+  <p>Repeat steps 26, 27, 28 and 29 with nuts on the other edges as shown in the image below. We do not need to fill the eight hollows, they are back up in case you break one of the other slots. You will have to complete sixteen (16) spacers, to follow to step 31 you can just to four but remember you will require the other twelve spacers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P030.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 031</b>
-  <p>Prepare four spacers, four M4 x 12 mm socket head screw, four flat washers and four M4 scres, also it is recommended to use a Bristol wrench alone as shown in the picture below.</p>
+  <p>Prepare four spacers, four M4 x 12 mm socket head screw, four flat washers and four M4 screws, also it is recommended to use a Bristol wrench alone as shown in the picture below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P031.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -247,7 +247,7 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 046</b>
-  <p>Make the connections on the points of 0V, 3.7-4.2V, 7.4-8.4V and 11.1-12.6V by using the soldering iron and tin. Do not forget to wear a face mask for this purposes. </p>
+  <p>Make the connections on the points of 0 V, 3.7 V -4.2 V, 7.4 V -8.4 V and 11.1 V -12.6 V by using the soldering iron and tin. Do not forget to wear a face mask for this purposes. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P046.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -257,7 +257,7 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 048</b>
-  <p>Proceed to weld the 4.2 connector with the cables that come from the 3.7-4.2V section of the battery holder.</p>
+  <p>Proceed to weld the 4.2 connector with the cables that come from the 3.7 V -4.2 V section of the battery holder.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P048.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -277,297 +277,300 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 052</b>
-  <p>Info...</p>
-  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P052.jpg" width="400"/><br/>
+  <p>Before proceeding make sure the batteries still fit on the battery holder and that the cables welding is strong enough (pull and push it to test resistance). If there are problems, change the weld or the cables, as supplying energy is very important for the robot to work.</p>
+  <br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 053</b>
-  <p>Info...</p>
-  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P053.jpg" width="400"/><br/>
+  <p>According to your batteries, you may need to stack additional battery holders, you can add parallel connections to it by using the same method to stack an additional floor that will still fit on the robot, so you can achieve a max of twelve batteries.</p>
+<br/>
 </div>
+
+For more information on changes of the energy stack, check the [Additional comments sections]()
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 054</b>
-  <p>Info...</p>
+  <p>Coming back to topic, prepare your multi-meter and test the continuity between all the cables, make sure to test the connection from the contacts of the batteries too.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P054.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 055</b>
-  <p>Info...</p>
+  <p>Also, make sure to check the continuity on the BMS module, for now without the batteries.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P055.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 056</b>
-  <p>Info...</p>
+  <p>Add the first two batteries and measure the voltage between the GND and first contact with the batteries, in the first section it should display you with a range of voltage between 3.7 V - 4.2 V .</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P056.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 057</b>
-  <p>Info...</p>
+  <p>Add the other four batteries, check the voltage between GND and the second contact point, do the same for the third contact point. You should get a voltage of 7.4 V - 8.4 V for the second point and a 11.1 V - 12.4 V for the third one. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P057.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 058</b>
-  <p>Info...</p>
+  <p>You can do additional test by removing batteries of the stack and check the parallels and series, if one point isn't correctly connected, do it again. When you are done, remove the original cables and/or protect them to avoid short circuits.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P058.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 059</b>
-  <p>Info...</p>
+  <p>USing the output of the stack you just created (+/- connections from the BMS), test the motors and check if the power is enough to move them. If not, check the stack again.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P059.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 060</b>
-  <p>Info...</p>
+  <p>After the test with the motors, make sure to take out the hat of the L298N driver that powers it by using the same input as the motors.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P060.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 061</b>
-  <p>Info...</p>
+  <p>Prepare the stack with four socket head M3 x 5 mm, four nuts and four flat washers. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P061.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 062</b>
-  <p>Info...</p>
+  <p>Place the stack and add screws tot he six standoffs added on step 023, be careful with the cables that go down the stack as you may pressure them with the first floor platform.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P062.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 063</b>
-  <p>Info...</p>
+  <p>Prepare the wall where we mounted the 3 state switch and six socket head screws M3 x 8 mm.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P063.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 064</b>
-  <p>Info...</p>
+  <p>Install the wall as shown in the picture, you can add washers (this is recommended if you are using 3D print).</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P064.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 065</b>
-  <p>Info...</p>
+  <p>Using the cable of the output of the BMS, measure the distance to the 3 state switch and cut it properly (ensure it is not too tight or too loose as you may need to place it or move it differently while following the steps).</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P065.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 066</b>
-  <p>Info...</p>
+  <p>Connect the cables to the switch by using a screw driver to the middle connectors as the BMS output can be used to power on the componennts of the robot (ON up) or to charge the batteries (ON down). Make sure to remember which is + and which is -.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P066.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 067</b>
-  <p>Info...</p>
+  <p>Add cables to the part other connectors, remember that the two above will be used for the charging of the robot and the two below for connecting to the robot system.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P067.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 068</b>
-  <p>Info...</p>
+  <p>Add a mark on the switch to help you remember the polarity of the cables on the switch, double check this to prevent issues ahead.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P068.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 069</b>
-  <p>Info...</p>
+  <p>Extend the cable intended for supplying energy to the robot, weld the tips and insert them on the regulator</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P069.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 070</b>
-  <p>Info...</p>
+  <p>Activate the switch for the robot output and check the input voltage on the regulator. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P070.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 071</b>
-  <p>Info...</p>
+  <p>Take 15 cm of the duplex cable, cut it, expose the tips with the help of a wire strippers and weld the tips by using tin and a soldering iron.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P071.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 072</b>
-  <p>Info...</p>
-  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P072.jpg" width="400"/><br/>
+  <p>Do not forget to test continuity with a multi-meter or DVM.</p>
+  <br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 073</b>
-  <p>Info...</p>
+  <p>Connect the duplex cable you just prepared from the input of the regulator tot he input of the 12 V and GND of the motor driver. This is done as the motors require 12 V to work properly.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P073.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 074</b>
-  <p>Info...</p>
+  <p>Insulate the cables on the input of the driver and the regulator, then check there is no short circuit.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P074.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 075</b>
-  <p>Info...</p>
+  <p>Prepare more duplex cable, this time at least 35 cm, expose the tips at one side of the wire with a wire stripper and weld them.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P075.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 076</b>
-  <p>Info...</p>
+  <p>Insert the cable you just prepared to the output of the regulator.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P076.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 077</b>
-  <p>Info...</p>
+  <p>Power on the circuit, and set the output of the regulator to 5 V. Validate with a multi-meter or DVM.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P077.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 078</b>
-  <p>Info...</p>
+  <p>Rotate the mobile base to get access to the cables and prepare wires of the sames colors to the pending ones for the motors, a wire strippers, tin and a soldering iron. Due to the cables being a little short they need an extension.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P078.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 079</b>
-  <p>Info...</p>
+  <p>Weld the wires to ensure they are at least 7.5 cm longer (you can do them longer if you want to manipulate them easier. Just, keep in mind that you will need a better organization of the wires). After you weld them, insulate the union and check resistance (pull them and test it).</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P079.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 080</b>
-  <p>Info...</p>
+  <p>Pass the wires through the spaces indicated in the image below. Also, keep in mind the pink notes for the direction of the motors.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P080.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 081</b>
-  <p>Info...</p>
+  <p>Connect the power wires of the DC motors as shown in the picutre, if you decide to change the order, keep this in mind when running the controller and hardware interface.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P081.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 082</b>
-  <p>Info...</p>
+  <p>Let's prepare now the second floor, so grab another complete platform, the LD19 LIDAR, three M3 hex standoffs x 10 mm, three M3 x 5 mm socket head screws, three M3 flat washers and three M3 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P082.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 083</b>
-  <p>Info...</p>
+  <p>Place and tighten the standoffs as shown in the picture below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P083.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 084</b>
-  <p>Info...</p>
+  <p>Place the LIDAR above the spacer, consider where you point the arrow that indicates the LIDAR (there is a small triangle on top of the sensor). Then using the screws, ensure it keeps in position, be careful when treating this sensor, for now you can leave the plastic protections.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P084.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 085</b>
-  <p>Info...</p>
+  <p>Prepare a ESP32 (30 pins DOIT dev Kit), a terminal adapter for ESP32 (30 pins), four M3 hex standoffs x 6 mm, four M3 flat washers and four M3 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P085.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 086</b>
-  <p>Info...</p>
+  <p>Add the spacers pointing the opposite side of the LIDAR. Make sure they are tight and ensure using the flat washers with the nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P086.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 087</b>
-  <p>Info...</p>
+  <p>Place the ESP32 Terminal Adapter as shown in the image below, where the USB / micro USB input for the ESP32 aims to the outside of the robot. Use the screws to keep it in place.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P087.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 088</b>
-  <p>Info...</p>
+  <p>Now, prepare two MG996r servos, two servo supports, six M3 x 12 mm socket head screws, six M3 flat washers, six M3 nuts, eight M4 x 10 mm socket head screws, eight M4 nuts and eight M4 flat washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P088.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 089</b>
-  <p>Info...</p>
+  <p>Place the servo support by using the M3 screws, nuts and flat washers as shown in the image below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P089.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 090</b>
-  <p>Info...</p>
+  <p>Repeat the process for the other side with the pair of the motor support. Ensure both pieces are tight as the servo may force these parts if the arm get stuck.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P090.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 091</b>
-  <p>Info...</p>
+  <p>Place the servos as illustrated below, be careful when passing the wire for the hollow as it may get stuck if the 3D print get a little bigger at that point. Do not forget to check the servos before and after installing them.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P091.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 092</b>
-  <p>Info...</p>
+  <p>Add the M4 screws to place and ensure the servo position.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P092.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 093</b>
-  <p>Info...</p>
+  <p>Repeat the usage of the M4 screws, nuts and washers with the other servo motor.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P093.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 094</b>
-  <p>Info...</p>
+  <p>Change the position of the wires, take advantage of the template so you ensure a helpful position for future placing.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P094.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 095</b>
-  <p>Info...</p>
+  <p>Add the servo connections to both of the motors. If you are using 3D print ones, try to force it with the help of a screw. Otherwise, and you are using the metallic ones, just make sure to put them properly.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P095.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 096</b>
-  <p>Info...</p>
+  <p>Place the second floor and check that the elements you connected fit.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P096.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 097</b>
-  <p>Info...</p>
+  <p>Remove the floor now, prepare some flinches as the connections are going to get started. If possible, mark the cables with the help of a black marker or color tape.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P097.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 098</b>
-  <p>Info...</p>
+  <p>Cut and open the duplex cable, prepare additional (and thinner cable), the wire strippers. Here we aim to divide the power of the servomotor of the first floor to the rest of the circuit that will go to other floors.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P098.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 099</b>
-  <p>Info...</p>
+  <p>Also prepare the soldering iron, tin and insulate tape. After cutting the cable (taking the picture of reference) let's move on to solder, we are going to keep red cables for + connections and black for - connections. In the case of the orange (+) and white (-) cables, its purpose is to light the optional servo on the third floor.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P099.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 100</b>
-  <p>Info...</p>
+  <p>Weld and add tin to the tips of the duplex cable at the output of the regulator. Then solder the cables as mentioned in the previous step</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P100.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 101</b>
-  <p>Info...</p>
+  <p>With a multi-meter or DVM check continuity from the regulator to the tips of the welded wirs.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P101.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 102</b>
-  <p>Info...</p>
+  <p>For now, leave the welded wires exposed as we will take advantage of the power cables of the encoders. As a comment, you can use non-welding techniques for the union, just ensure that they keep connected.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P102.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 103</b>
-  <p>Info...</p>
+  <p>Pass the wires (duplex and white/orange pair) for the hollow specified on the image below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P103.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 104</b>
-  <p>Info...</p>
+  <p>Place the cables as suggested below, and weld the blue and black cables to the motor, to the 5 V and GND connections that were made 4 steps ago. This are the cables to power on the motor encoders. After you are done, do not forget to insulate them, for example, with insulate tape.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P104.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 105</b>
-  <p>Info...</p>
+  <p>Using the red and black wires welded before, connect them to the servo motors for powering them up in the future. Make sure to connect them properly, as the red goes with the red and the black goes with the brown.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P105.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 106</b>
-  <p>Info...</p>
+  <p>Prepare two male-male wires (in this case the convention for color is orange), and keep in mind the motors sight to make the proper connection in the next step.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P106.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 107</b>
-  <p>Info...</p>
+  <p>Connect the left servo to the GPIO 25 of the ESP32, and for the right servo use the GPIO 23. Then, prepare four male-female wires (preferably use purple and gray)</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P107.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 108</b>
-  <p>Info...</p>
+  <p>Let's proceed to make motor driver connections. For IN1 and IN2 use gray cables and connect them to the GPIO 19 and 18 respectively. For the IN3 and IN4 use purple cable and connect them to the GPIO 21 and 22 respectively.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P108.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 109</b>
-  <p>Info...</p>
+  <p>Ensure that the cables aren't tangled as the platform of the second floor will be rotated after finishing the connections. On purpose on that, prepare two male-female yellow cables.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P109.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 110</b>
-  <p>Info...</p>
+  <p>The yellow cables would be used for the PWM pins (ENA and ENB), so connect the ENA to the GPIO 16 and the ENB to the GPIO17. Then prepare wire and a shovel tip screwdriver.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P110.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
