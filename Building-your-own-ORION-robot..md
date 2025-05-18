@@ -222,7 +222,7 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 041</b>
-  <p>Put the wall we just mounted to a side, and prepare the next components: 6 18650 batteries, 2 battery holders (x3), a BMS module for 18650 batteries with capacity of 20 A, cable, tin (or solder), wire strippers and soldering iron.</p>
+  <p>Put the wall we just mounted to a side, and prepare the next components: six 18650 batteries, 2 battery holders (x3), a BMS module for 18650 batteries with capacity of 20 A, cable, tin (or solder), wire strippers and soldering iron.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P041.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -232,7 +232,7 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 043</b>
-  <p>Also, prepare the battery holder support plate, four M3 x 10 mm, four M3 nuts and four M3 washers, they will be used to position the battery holders.</p>
+  <p>Also, prepare the battery holder support plate, four M3 x 10 mm button head screws (recommended as the batteries may not fit when using socket head screws), four M3 nuts and four M3 washers, they will be used to position the battery holders.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P043.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -570,152 +570,152 @@ For more information on changes of the energy stack, check the [Additional comme
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 110</b>
-  <p>The yellow cables would be used for the PWM pins (ENA and ENB), so connect the ENA to the GPIO 16 and the ENB to the GPIO17. Then prepare wire and a shovel tip screwdriver.</p>
+  <p>The yellow cables would be used for the PWM pins (ENA and ENB), so connect the ENA to the GPIO 16 and the ENB to the GPIO 17. Then prepare wire and a shovel tip screwdriver.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P110.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 111</b>
-  <p>Info...</p>
+  <p>Then proceed with connecting the cables you just prepare to the VIN and GND pins of the ESP32, by using the screws of the terminal adapter. In this case, the yellow cable is for + polarity and the white wire is - polarity.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P111.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 112</b>
-  <p>Info...</p>
+  <p>Connect this wires to the driver pints, the yellow one with the 5 V screw driver pin and the white one with the GND to create a common ground that includes the motors.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P112.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 113</b>
-  <p>Info...</p>
+  <p>Double check the wire connections make until this point. All of the connections made are going to be used as outputs (excluding the power ones). Then grab the yellow cables of the motors, they are the channel A of the encoders and place them on the GPIO 32 (left motor) and GPIO 34 (right motor). </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P113.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 114</b>
-  <p>Info...</p>
+  <p>Grab the connections for the channel B of the encoders (green wires coming from the motors), and connect them to the ESP32, in this case the channel B of the left motor goes to the GPIO 33; for the other case (right motor) it will go on GPIO 35. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P114.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 115</b>
-  <p>Info...</p>
+  <p>All the connections of the first floor must be completed at this point, so the next step is to re-orientate the second floor (make sure the arrow of the LIDAR is pointing to the front of robot, which is to the wall where the switch is.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P115.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 116</b>
-  <p>Info...</p>
+  <p>Ensure the position of the cables by using insulate tape, you can change the element to joint the cables if you prefer.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P116.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 117</b>
-  <p>Info...</p>
+  <p>Extend the power cables vertically and keep in hand the scissors and more insulate tape. Also, do not forget to prepare the LIDAR serial and its proper wire.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P117.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 118</b>
-  <p>Info...</p>
+  <p>Connect the LIDAR to the serial device.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P118.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 119</b>
-  <p>Info...</p>
+  <p>Taking care of the wires, move the serial device to the side and it will be positioned to ease the cable management by using the custom spacers. So, prepare more insulate tape.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P119.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 120</b>
-  <p>Info...</p>
+  <p>Ensure the serial device is hold tight, also do not forget to leave space to the micro USB connection and take care of the cables, do not push/pull them too hard.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P120.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 121</b>
-  <p>Info...</p>
+  <p>As the micro USB cable that comes with the LIDAR is short, replace it with one longer. The connection will be made with a RPi located on the four flour, so consider this distance when estimating the cable length.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P121.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 122</b>
-  <p>Info...</p>
+  <p>Connect the cable and place it with insulate tape as suggested below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P122.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 123</b>
-  <p>Info...</p>
+  <p>Prepare four custom spacers, the ones we prepare on steps 25 - 30, four M4 x 16 mm socket head screws, four M4 nuts and four M4 flat washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P123.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 124</b>
-  <p>Info...</p>
+  <p>Insert a M4 screw into the custom spacer and connect it to one of the corners, and then tighten by using the flat washer and the nut. Remember that you can rotate the spacer to help you on this process, also you can insert a Bristol wrench and keep in position the screw while tighten with the help of pliers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P124.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 125</b>
-  <p>Info...</p>
+  <p>Repeat the process for the second spacer, in this case, check that you can easily move the LIDAR's cable to pass along this support, if not move the insulate tape.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P125.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 126</b>
-  <p>Info...</p>
+  <p>Repeat the process of installation of the other two custom spacers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P126.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 127</b>
-  <p>Info...</p>
+  <p>Pause for a moment, and check that everything holds on position.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P127.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 128</b>
-  <p>Info...</p>
+  <p>Prepare two servo walls, and eight M3 x 8 mm screws.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P128.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 129</b>
-  <p>Info...</p>
+  <p>Place the servo wall on the side of the robot between the first and second floor, then by using the screws, connect it to the robot. Validate that the hole math the servo connection. Repeat the process on the other side.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P129.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 130</b>
-  <p>Info...</p>
+  <p>Prepare the arms and two M3 x 15 mm socket head screws.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P130.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 131</b>
-  <p>Info...</p>
+  <p>Insert the screws inside the arms holes, and connect to the servo connection. Ensure that the arms in horizontal position are on the middle of its amplitude of movement (in this case the servos are 0° to 180°, so they should be at 90°). You can ensure this by programming the ESP32 on the first floor with a simple calibration program.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P131.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 132</b>
-  <p>Info...</p>
-  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P132.jpg" width="400"/><br/>
-</div>
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <b>Step 133</b>
-  <p>Info...</p>
-  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P133.jpg" width="400"/><br/>
-</div>
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <b>Step 134</b>
-  <p>Info...</p>
-  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P134.jpg" width="400"/><br/>
-</div>
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <b>Step 135</b>
-  <p>Info...</p>
+  <p>Prepare a USB C cable (or a micro USB cable, according your ESP32), then connect it to your ESP32 and pass the cable as shown in the image below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P135.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
+  <b>Step 133</b>
+  <p>Prepare the regulator wall and four M3 x 8 mm </p>
+  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P132.jpg" width="400"/><br/>
+</div>
+<div style="display: inline-block; text-align: center; margin: 10px;">
+  <b>Step 134</b>
+  <p>Install the wall and check that you can watch the regulator and that the driver have access to ventilation.</p>
+  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P133.jpg" width="400"/><br/>
+</div>
+<div style="display: inline-block; text-align: center; margin: 10px;">
+  <b>Step 135</b>
+  <p>The first floor is done. Check if the wheels doesn't have contact with the lateral walls. If it is so, it is recommended to dismount the lateral walls and with the help of a motor tool or files or sand paper.</p>
+  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P134.jpg" width="400"/><br/>
+</div>
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 136</b>
-  <p>Info...</p>
+  <p>Do not forget the cable of the ESP32 that is in charge of the actuators (DC motor and servos)</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P136.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 137</b>
-  <p>Info...</p>
+  <p>If you prefer so, you can add extra tape to ensure the position of the components.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P137.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 138</b>
-  <p>Info...</p>
+  <p>Now grab the two cables of the LIDAR and the ESP32 and ensure them to the column, leave space for adding the nut and washer later.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P138.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 139</b>
-  <p>Info...</p>
+  <p>IF you intend to use the recommended speakers for RPI4, prepare them along with the bases and four M3 x 10 mm socket head screws, four M3 washers and four M3 nuts. If you intend to use the single speaker recommended for the RPI5, check the instructions on additional notes and skip until the step 144.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P139.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
