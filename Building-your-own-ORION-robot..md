@@ -97,7 +97,7 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 016</b>
-  <p>Add the caster wheel, and then add the lock washers and the nuts, tighten with the help of flinches.</p>
+  <p>Add the caster wheel, and then add the lock washers and the nuts, tighten with the help of pliers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P016.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -122,7 +122,7 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 021</b>
-  <p>Install the regulator support by using the hollows showed in the image below and adding the M3 x 10 mm screws with the nut and washer properly.</p>
+  <p>Install the regulator support by using the holles showed in the image below and adding the M3 x 10 mm screws with the nut and washer properly.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P021.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -137,17 +137,17 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 024</b>
-  <p>Add the spacers to the hollows specified in the image below, this will serve for the support of the battery stack elements.</p>
+  <p>Add the spacers to the holes specified in the image below, this will serve for the support of the battery stack elements.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P024.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 025</b>
-  <p>Put the car aside and let's prepare the spacers, prepare a 10 x 80 custom spacer with four M3 nuts, also consider a hammer and flinches.</p>
+  <p>Put the car aside and let's prepare the spacers, prepare a 10 x 80 custom spacer with four M3 nuts, also consider a hammer and pliers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P025.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 026</b>
-  <p>With the help of the flinches, insert one M3 nut on the base lateral slots. If it doesn't fit due to tolerance issues, you can heat the nut a little and then place it. Be careful with this process.</p>
+  <p>With the help of the pliers, insert one M3 nut on the base lateral slots. If it doesn't fit due to tolerance issues, you can heat the nut a little and then place it. Be careful with this process.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P026.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -157,17 +157,17 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 028</b>
-  <p>Do not worry if it comes in and it doesn't match the hollow, just make sure it is in the correct position and follow to the next step.</p>
+  <p>Do not worry if it comes in and it doesn't match the hole, just make sure it is in the correct position and follow to the next step.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P028.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 029</b>
-  <p>By using thinner flinches, push more the nut until it matches the hollow. You can check by passing a screw and try to tighten, if it doesn't tight check the match of the hollow.</p>
+  <p>By using thinner pliers, push more the nut until it matches the holle. You can check by passing a screw and try to tighten, if it doesn't tight check the match of the holle.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P029.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 030</b>
-  <p>Repeat steps 26, 27, 28 and 29 with nuts on the other edges as shown in the image below. We do not need to fill the eight hollows, they are back up in case you break one of the other slots. You will have to complete sixteen (16) spacers, to follow to step 31 you can just to four but remember you will require the other twelve spacers.</p>
+  <p>Repeat steps 26, 27, 28 and 29 with nuts on the other edges as shown in the image below. We do not need to fill the eight holes, they are back up in case you break one of the other slots. You will have to complete sixteen (16) spacers, to follow to step 31 you can just to four but remember you will require the other twelve spacers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P030.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -475,7 +475,7 @@ For more information on changes of the energy stack, check the [Additional comme
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 091</b>
-  <p>Place the servos as illustrated below, be careful when passing the wire for the hollow as it may get stuck if the 3D print get a little bigger at that point. Do not forget to check the servos before and after installing them.</p>
+  <p>Place the servos as illustrated below, be careful when passing the wire for the hole as it may get stuck if the 3D print get a little bigger at that point. Do not forget to check the servos before and after installing them.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P091.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -505,7 +505,7 @@ For more information on changes of the energy stack, check the [Additional comme
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 097</b>
-  <p>Remove the floor now, prepare some flinches as the connections are going to get started. If possible, mark the cables with the help of a black marker or color tape.</p>
+  <p>Remove the floor now, prepare some pliers as the connections are going to get started. If possible, mark the cables with the help of a black marker or color tape.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P097.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -535,7 +535,7 @@ For more information on changes of the energy stack, check the [Additional comme
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 103</b>
-  <p>Pass the wires (duplex and white/orange pair) for the hollow specified on the image below.</p>
+  <p>Pass the wires (duplex and white/orange pair) for the hole specified on the image below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P103.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -715,337 +715,341 @@ For more information on changes of the energy stack, check the [Additional comme
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 139</b>
-  <p>IF you intend to use the recommended speakers for RPI4, prepare them along with the bases and four M3 x 10 mm socket head screws, four M3 washers and four M3 nuts. If you intend to use the single speaker recommended for the RPI5, check the instructions on additional notes and skip until the step 144.</p>
+  <p>If you intend to use the recommended speakers for RPI4, prepare them along with the bases and four M3 x 10 mm socket head screws, four M3 washers and four M3 nuts. If you intend to use the single speaker recommended for the RPI5, check the instructions on additional notes and skip until the step 144. Finally, do not forget to prepare the complete plate that will serve as third floor.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P139.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 140</b>
-  <p>Info...</p>
+  <p>Take the speaker support and place it as the image below by using two M3 x 10 mm screws, two M3 washers and two M3 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P140.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 141</b>
-  <p>Info...</p>
+  <p>Avoid to put them on the servo holes used previously with the second floor.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P141.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 142</b>
-  <p>Info...</p>
+  <p>Repeat the process for the other motor support.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P142.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 143</b>
-  <p>Info...</p>
+  <p>Take off the adhesive protections of the speakers, and place them on the speaker supports.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P143.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 144</b>
-  <p>Info...</p>
+  <p>If you intent to use the Maixsense A010 and the G-Mov module, consider the next steps, otherwise drag your attention to the additional notes section and move to step 152 (ignore the cameras if your selection is different). If it is the case, prepare the Maixsense A010, its USB-C cable, the Maixsense custom support, two M3 x 10 mm socket head screws, two M3 x 8 mm socket head screws, four M3 nuts and four M3 flat washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P144.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 145</b>
-  <p>Info...</p>
+  <p>Join the Maixsense with its support by using the M3 x 8 mm screws, M3 nuts and M3 washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P145.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 146</b>
-  <p>Info...</p>
+  <p>Then place the support by using the holes illustrated in the image below, use the M3 x 10 mm screws, M3 nuts and M3 washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P146.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 147</b>
-  <p>Info...</p>
+  <p>Connect the USB-C cable of the Maixsense.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P147.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 148</b>
-  <p>Info...</p>
+  <p>Prepare the G-Mov module.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P148.jpg" width="400"/><br/>
 </div>
+
+For more information on the G-Mov module, check the [G-Mov Project Github Repository](https://github.com/DanielFLopez1620/G-Mov_Project).
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 149</b>
-  <p>Info...</p>
+  <p>Connect the cables of the accelerometer (MPU6050-GY521 module), for 5V, GND and I2C interface connections, remember the colors you select for them.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P149.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 150</b>
-  <p>Info...</p>
+  <p>Prepare four M3 nuts and four M3 flat washers, and do not forget he G-Mov module.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P150.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 151</b>
-  <p>Info...</p>
+  <p>Before moving on, make sure that both pairs of power cables are there too. You can insulate tape to keep them in place with the custom spacer.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P151.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 152</b>
-  <p>Info...</p>
+  <p>Place the G_Mov module on the proper holes. Also prepare other four custom spacers, four M4 x 16 mm socked head screws, four M4 nuts and four M4 flat washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P152.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 153</b>
-  <p>Info...</p>
+  <p>When moving to step 154, be careful with the cables and wires on the floors below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P153.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 154</b>
-  <p>Info...</p>
+  <p>Put the third floor in position and pass the power cables over the same hole as the level below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P154.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 155</b>
-  <p>Info...</p>
+  <p>Then, pass the USB cables for the LIDAR and ESP32 too.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P155.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 156</b>
-  <p>Info...</p>
+  <p>Connect the power cables (orange and white, or + / -) to the servo of the G-Mov module. IF you are not using the G-Mov module, ignore this step but ensure that the cable doesn't produce a short circuit.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P156.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 157</b>
-  <p>Info...</p>
+  <p>Use insulate tape to keep the cables in a secure position.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P157.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 158</b>
-  <p>Info...</p>
+  <p>You can add more tape if you want. However, do not attach the accelerometer wires to this floor as they are going to be connected on the next floor, so keep them easy to manipulate.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P158.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 159</b>
-  <p>Info...</p>
+  <p>If the cable of the speakers it too long, use insulate tape to manage it better.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P159.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 160</b>
-  <p>Info...</p>
+  <p>Also, place the volume control system with tape.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P160.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 161</b>
-  <p>Info...</p>
+  <p>Double chack the cable connections as we are going to add the next floor.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P161.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 162</b>
-  <p>Info...</p>
+  <p>Prepare two M4 x 12 mm, two M4 flat washers and two M4 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P162.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 163</b>
-  <p>Info...</p>
+  <p>Ensure the third floor base as shown in the image below, in these point there won't be any other custom spacer.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P163.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 164</b>
-  <p>Info...</p>
+  <p>Prepare four custom spacers, four M4 x 16 mm screws, four M4 flat washers and four M4 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P164.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 165</b>
-  <p>Info...</p>
+  <p>Install two spacer on the points illustrated below, use two screws, two nuts and two washers. Do not forget to help you with pliers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P165.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 166</b>
-  <p>Info...</p>
+  <p>Add the other two spaces following the same line of previous floors, remember that you can rotate the spacers in order to help you when tightening them.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P166.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 167</b>
-  <p>Info...</p>
+  <p>Search for the LIDAR walls (2 flidar and 2 llidar walls) and sixteen M3 x 8 mm socket head screws.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P167.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 168</b>
-  <p>Info...</p>
+  <p>Put the first wall on the back of the robot, and keep it in place with the help of four screws. You can add additional (four) washers, this is recommended to strengthen the joints.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P168.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 169</b>
-  <p>Info...</p>
+  <p>Repeat the process with the lateral wall, keep in mind that the front and lateral wall have different lengths. Also, ensure the correct position of the spacers when joining the walls. You can add additional (four) washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P169.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 170</b>
-  <p>Info...</p>
+  <p>Proceed to add the wall of the LIDAR floor that goes on the front of the robot. You can add additional (four) washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P170.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 171</b>
-  <p>Info...</p>
+  <p>Add the last wall of the LIDAR by using the last four screws asked above. You can add additional (four) washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P171.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 172</b>
-  <p>Info...</p>
+  <p>Prepare the lateral curve walls. If you are using the lateral speakers ensure they have the speaker sound holes. Otherwise, as you are using the single USB speaker, use the curve wall without the sound holes. Also, prepare eight M3 x 8 mm socket head screws.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P172.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 173</b>
-  <p>Info...</p>
+  <p>Add one lateral wall as shown in the image below. You can add additional (four) washers in 
+order to better placement.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P173.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 174</b>
-  <p>Info...</p>
+  <p>Add the other wall, following the same reference. You can add additional (four) washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P174.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 175</b>
-  <p>Info...</p>
+  <p>Prepare two digital touch sensor, two touch sensor supports, four M2.5 x 16 mm socket head screws, four M2.5 nuts, four M2.5 flat washers and six cables (it is recommended that they are 2 blacks, two reds and two green/blue).</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P175.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 176</b>
-  <p>Info...</p>
+  <p>Connect the cables following that red ones are for 5 V, black ones for GND and green/blue ones are for signal. This may vary if you do not use the same sensors as suggested on the list and it will also affect that the supports won't fit.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P176.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 177</b>
-  <p>Info...</p>
+  <p>By using the M2.5 screws pass them to connect the supports with the sensors. Be careful when tightening the screws, if you note flexion on the sensors PCBs try changing the supports.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P177.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 178</b>
-  <p>Info...</p>
+  <p>Pass the wires through the hole shown below and place the sensor as suggested.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P178.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 179</b>
-  <p>Info...</p>
+  <p>Then, using the screw holes present, place the touch sensor and tighten by using the washers and nuts on the other side. You can help your self with pliers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P179.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 180</b>
-  <p>Info...</p>
+  <p>Repeat the process for the second touch sensor on the other side.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P180.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 181</b>
-  <p>Info...</p>
+  <p>At this point, the robot should look like this.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P181.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 182</b>
-  <p>Info...</p>
+  <p>As a brief interruption, note, that you can use the plates of ORION to create different structures to test with the robot or create your own versions of ORION, for example, we have here a little demo of a minimalist (and unstable) configuration to test the control algorithm you may implement with the DC motors.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P182.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 183</b>
-  <p>Info...</p>
+  <p>Coming back to the assembly process, prepare a complete floor, two custom spacers, two M4 x 12 mm socket head screws, two M4 flat washers and two M4 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P183.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 184</b>
-  <p>Info...</p>
+  <p>Install the spacers in the position presented in the image below</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P184.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 185</b>
-  <p>Info...</p>
+  <p>Prepare a RPi, a booted SD card (Ubuntu 24.04), a ESP32 30 pins, a ESP32 Terminal Adapter of 30 pins, eight M3 female-male hex standoff x 10 mm, eight M3 x 5 mm socked head screws, eight M3 flat washers and eight M3 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P185.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 186</b>
-  <p>Info...</p>
+  <p>Add four standoffs, four M3 nuts and four M3 washers as shown in the image below. This is where the RPi will be placed.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P186.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 187</b>
-  <p>Info...</p>
+  <p>Mount the RPi by using the M3 x 5 mm screws.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P187.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 188</b>
-  <p>Info...</p>
+  <p>Insert the micro SD card of the robot system.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P188.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 189</b>
-  <p>Info...</p>
+  <p>Now, add the spacers for the ESP32 (do not forget the washers and nuts) in the position shown below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P189.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 190</b>
-  <p>Info...</p>
+  <p>Mount the terminal adapter as recommended with the M3 x 5 mm screws that are left. The enable pin is mounted on the right upper corner based on the photo below. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P190.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 191</b>
-  <p>Info...</p>
+  <p>Place the ESP32, in this case the USB-C / Micro USB connector aims to the center of the robot.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P191.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 192</b>
-  <p>Info...</p>
+  <p>Add a USB Hub to connect more devices.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P192.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 193</b>
-  <p>Info...</p>
+  <p>Bring back the rest of the robot and keep in hand the fourth floor.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P193.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 194</b>
-  <p>Info...</p>
+  <p>Mount the next floor and make sure you pass all the cables (accelerometer wires, LIDAR cable, ESP32 of first floor cable, power cable and touch sensors wires) to the fourth floor.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P194.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 195</b>
-  <p>Info...</p>
+  <p>Prepare the last two custom spacers, four M4 x 16 mm socket head screws, four M4 flat washers and four M4 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P195.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 196</b>
-  <p>Info...</p>
+  <p>Join the fourth floor with the middle spacers by using one M4 x 16 mm screw, one M4 nut and one M4 washer, if you do not reach to put the nut, get help of a magnet.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P196.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 197</b>
-  <p>Info...</p>
+  <p>Repeat the previous step for the other side. And add the other two spacers as we have been making with the rest of them.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P197.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 198</b>
-  <p>Info...</p>
+  <p>Connect the camera ribbon (extended) to the RPi.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P198.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 199</b>
-  <p>Info...</p>
+  <p>Connect the Maixsense USB port.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P199.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 200</b>
-  <p>Info...</p>
+  <p>Connect the speaker jack and power cables.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P200.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 201</b>
-  <p>Info...</p>
+  <p>Connect the LIDAR USB cable, if it too long, tangle it and ensure it with insulate tape.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P201.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 202</b>
-  <p>Info...</p>
+  <p>Connect the ESP32 cable (of the first floor) to the USB Hub.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P202.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 203</b>
-  <p>Info...</p>
+  <p>Search for a USB C cable for the second ESP32, and connect it.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P203.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 204</b>
-  <p>Info...</p>
+  <p>Then connect the second ESP32 to the USB Hub.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P204.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 205</b>
-  <p>Info...</p>
+  <p>Review the connections before proceeding.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P205.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
