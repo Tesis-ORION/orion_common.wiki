@@ -184,17 +184,78 @@ In case you are working with the RPi4, it is recommended to use the a small doub
 
 In case you are working with the RPi5, it doesn't have a jack port, so you need a small speaker. This causes to use the simple curve wall and add the speaker wall to the back of the robot.
 
-Both recommendatiosn are present in the tables of cost below.
+Both recommendations are present in the tables of cost below.
 
 Go to [Index](#index)
 
 ## Costs
+Here you can find tables related to the component and element costs, and recommended links to buy them on Amazon.
+
+DISCLAIMER: All the prices are in USD as the 19th May 2025. Also, neither of the product presented below were sponsored, they were selected for price and design considerations during the process of the prototypes.
 
 ### Required elements
 
+| Name                                     | Unitary value | Quantity | Subtotal   | Link         |
+|------------------------------------------|---------------|----------|------------|--------------|
+| DC Motor encoder/reductor 130 rpm (Kit)  |     17.39     |     2    |  34.78     | [Amazon](https://www.amazon.com/Encoder-Magnetic-Gearbox-Bracket-Reduction/dp/B07X7M1LLQ?ref_=ast_sto_dp)                                                |
+| Caster wheel 1"                          |      1.25     |     2    |    2.5     | [Amazon](https://www.amazon.com/ZXHAO-Swivel-Caster-Rectangle-Bearing/dp/B07GLPJJ7D/ref=sr_1_3?sr=8-3)                                                |
+| L298N Motor DC Dual H Bridge Driver Con. |      2.25     |     1    |    2.25    | [Amazon](https://www.amazon.com/BOJACK-H-Bridge-Controller-Intelligent-Mega2560/dp/B0C5JCF5RS/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)   |
+| 3 Position Swtich 12VDC/15A              |      3.00     |     1    |    3.00    | [Amazon](https://www.amazon.com/CNAODUN-Waterproof-Toggle-Position-Weatherproof/dp/B0C68MYYLW/ref=sr_1_19?sr=8-19)                                                |
+| 18650 battery 3.7V 6000mAh               |      5.00     |    12    |   60.00    | Amazon doesn't ship batteries, search on your country.   |
+| BMS 18650 3S 20A PCB                     |      7.52     |     1    |    7.52    | [Amazon](https://www.amazon.com/Gumps-grocery-Lithium-Battery-Protection/dp/B0813L12X4/ref=sr_1_2?sr=8-2)                                                |
+| Battery holder kits (18650x3 4 units)    |      9.99     |     1    |    9.99    | [Amazon](https://www.amazon.com/DAIERTEK-18650-Battery-Holder-Total/dp/B0BG3YLCFD/ref=sr_1_2?sr=8-2)                                                |
+| Duplex cable 10 ft  18 AWG               |      7.99     |     1    |    7.99    | [Amazon](https://www.amazon.com/Conductor-Electrical-Oxygen-Free-Automotive-2AWG-16-4FT/dp/B0C5T296SR/ref=sr_1_1?sr=8-1)                                                |
+| 22 AWG wire 25 ft red and black          |      9.98     |     1    |    9.98    | [Amazon](https://www.amazon.com/BNTECHGO-Silicone-Flexible-Strands-Stranded/dp/B07HGT44XY/ref=sr_1_2_sspa?sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY)                                                |
+| 120 Dupont Wire (FF, FM, MM) multicolor  |      6.98     |     1    |    6.98    | [Amazon](https://www.amazon.com/Elegoo-EL-CP-004-Multicolored-Breadboard-arduino/dp/B01EV70C78/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)                                                |
+| LD19 Lidar Sensor                        |      74.90    |     1    |   74.90    | [Amazon](https://www.amazon.com/youyeetoo-D300-Resistant-Raspberry-Tutorial/dp/B0B1QCV4XR/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)                                                |
+| USB A to USB C cable 2ft (x2)            |       6.99    |     1    |   6.99     | [Amazon](https://www.amazon.com/Charging-etguuds-Braided-Charger-Samsung/dp/B0B8D4DS19/ref=sr_1_3?sr=8-3)                                                |
+|  USB A to micro USB 1.5 ft               |       5.49    |     1    |   5.49     | [Amazon](https://www.amazon.com/Replacement-Gold-Plated-Connectors-Compatible-Handheld/dp/B0DLPCQRR9/ref=sr_1_9?sr=8-9)                                                |
+|  ESP32 30 pin and terminal adapter (x3)  |     19.99     |     1    |   19.99    | [Amazon](https://www.amazon.com/DORHEA-ESP-WROOM-32-Development-Interface-Breakout/dp/B0CP5FN6N4/ref=sr_1_3?sr=8-3)                                                |
+|  MG996r servo motor 180° (x2)            |      9.99     |     1    |    9.99    | [Amazon](https://www.amazon.com/AEDIKO-MG996R-Control-Digital-Helicopter/dp/B09BZ5955Z/ref=sr_1_9?sr=8-9)                                                |
+|  Digital Capacitive Touch Switch         |      0.85     |     4    |     3.40   | [Amazon](https://www.amazon.com/HiLetgo-TTP223B-Capacitive-Digital-Raspberry/dp/B00HFQEFWQ/ref=sr_1_1?sr=8-1)                                                |
+| USB Hub 3.0 Ports                        |      14.99    |     1    |   14.99    | [Amazon](https://www.amazon.com/UGREEN-Adapter-MacBook-Chromebook-Pixelbook/dp/B07PY87TBD/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY)                                                |
+| ILI9225 TFT LCD Module                   |      12.49    |     1    |   12.49    | [Amazon](https://www.amazon.com/HiLetgo-ILI9225-176x220-Support-Arduino/dp/B00LSG5HI0/ref=sr_1_1?sr=8-1)                                                |
+| Fuente 12 V 5 A Salida DC Jack           |      9.98     |     1    |   9.98      | [Amazon](https://www.amazon.com/Converter-Transformer-100-240v-5-5x2-5mm-Security/dp/B0CW2PJQLJ/ref=sr_1_3?sr=8-3)                                                |
+| M3 Bristol Screw Kit 2240 PCS            |     23.99     |     1    |   23.99     | [Amazon](https://www.amazon.com/Kadrick-M3-Assortment-M3x4MM-35MM-Printing/dp/B0CQNN6NY3/ref=sr_1_4?sr=8-4)                                                |
+| M4 Bristol Screw Kit 1400 PCS            |     26.99     |     1    |   26.99     | [Amazon](https://www.amazon.com/Kadrick-M4-Assortment-M4x6MM-40MM-M3/dp/B0CQNPWSG4/ref=sr_1_4?sr=8-4)                                                |
+| M3 Brass Standoffs Kit                   |     17.99     |     1    |   17.99     | [Amazon](https://www.amazon.com/Csdtylh-Male-Female-Standoff-Stainless-Assortment/dp/B06Y5TJXY1/ref=sr_1_3?sr=8-3)                                                |
+|                                          |               |   Total  |  379.19     |                                                                    |
+
+Additionally, if you choose the RPi4, consider the next:
+
+| Name                                     | Unitary value | Quantity | Subtotal   | Link         |
+|------------------------------------------|---------------|----------|------------|--------------|
+| RPi4 Starter Kit (4GB RAM)               |     102.99    |     1    |  102.99     | [Amazon](https://www.amazon.com/RasTech-Raspberry-Starter-Heatsink-Screwdriver/dp/B0C8LV6VNZ/ref=sxin_16_pa_sp_search_thematic_sspa?cv_ct_cx=rpi4&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sr=1-1-6024b2a3-78e4-4fed-8fed-e1613be3bcce-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9zZWFyY2hfdGhlbWF0aWM)                                                |
+| Mini Dual Speakers                       |      14.99     |     1    |   14.99    | [Amazon](https://www.amazon.com/XMSJSIY-Computer-Speaker-Speakers-Notebook/dp/B0D7L5JQJC/ref=sr_1_19?sr=8-19&xpid=oGv0nkOBESamg)                                                |
+| USB C Male PCB                           |      5.67      |     1    |    5.67    | [Amazon](https://www.amazon.com/chenyang-Connector-Repair-Replacement-Adapter/dp/B00VJ946GU/ref=sr_1_14?sr=8-14)   |
+|                                          |                |  Total   |   123.65    |                                                                                                          |
+
+Otherwise, and you choose the RPi5, consider the next:
+
+| Name                                     | Unitary value | Quantity | Subtotal   | Link         |
+|------------------------------------------|---------------|----------|------------|--------------|
+| RPi5 Starter Kit (8GB)                   |     145.99    |     1    |  145.99    | [Amazon](https://www.amazon.com/RasTech-Raspberry-Starter-Heatsink-Screwdriver/dp/B0CW1RL12G/ref=sr_1_2_sspa?sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1)                                                |
+| Mini USB Speaker                        |      13.99     |     1    |   13.99    | [Amazon](https://www.amazon.com/HONKYOB-Speaker-Computer-Multimedia-Notebook/dp/B075M7FHM1/ref=sr_1_3?sr=8-3)                                                |
+| USB C Male PCB  5A                      |      8.99      |     1    |    8.99    | [Amazon](https://www.amazon.com/Cermant-Connectors-Current-Adapter-Housing/dp/B0DRYFDWYC/ref=sr_1_18?sr=8-18)   |
+|                                          |                |  Total   |   168.97    |                                                                                                          |
+
 ### Optional elements
 
+The optional elements, mainly refer to the cameras, you can select one from:
+
+| Name                                     | Unitary value | Quantity | Subtotal   | Link         |
+|------------------------------------------|---------------|----------|------------|--------------|
+| Maixsense A010 Depth Camera              |     36.99     |     1    |  36.99     | [Amazon](https://www.amazon.com/Sipeed-MaixSense-Onboard-Processor-Support/dp/B0BWM21YK8/ref=sr_1_1?sr=8-1)                                                |
+| Astra S RGBD Camera                      |      89.97    |     1    |   89.97    | [Amazon](https://www.amazon.com/GFTVRCE-Somatosensory-Gesture-Recognition-Scanner/dp/B0C2H4QL5F/ref=sr_1_1?sr=8-1)                                                |
+| UOS30A RGBD Camera                       |     139.93    |     1    |   139.93   | [Amazon](https://www.amazon.com/WayPonDEV-OS30A-Binocular-Structured-Avoidance/dp/B0C9PMDKSJ)   |
+
 ### Processes
+
+As mentioned above, ORION can be build using 3D print processes and/or laser cut.
+
+On one hand, with only 3D print, you may need between 750 gr to 1500 gr according how to specify to print the pieces. The cost of a 1Kg of PLA is 16.99 USB ([White PLA of ELEGOO](https://www.amazon.com/ELEGOO-Filament-Dimensional-Accuracy-Cardboard/dp/B0BM7446JH/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY)), and the stimated cost to 3D print the pieces if you give the material to a workshop is between 40 - 60 USDs.
+
+On the other hand, if we cut the platforms and walls from MDF (wood) with laser, it can be used 1 m² of material with a stimated cost of [45 USDs](https://articulo.mercadolibre.com.co/MCO-619715581-lamina-tabla-madera-mdf-50-x-50-cm-x-5-unidades-_JM?searchVariation=83367775807#polycard_client=search-nordic&searchVariation=83367775807&position=39&search_layout=stack&type=item&tracking_id=4c45ce1a-0ed3-4007-afe6-bcfa04d6356b) and a process of cutting with a cost of 40 USDs, it leaves only to print almost 300 gr.
 
 ## Recommendations
 
