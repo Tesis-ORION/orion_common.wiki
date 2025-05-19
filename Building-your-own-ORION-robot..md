@@ -1,21 +1,180 @@
 # Building your own ORION
 
+## Index
+
 Here you can find the collection of resources to build your own ORION robot:
 
-- [Materials]().
-- [Recommendations]().
-- [Steps for construction]().
-- [Results]().
-- [Additional notes]().
+- [Materials](#materials).
+  - [Mandatory materials](#mandatory-materials-and-components).
+  - [Optional materials](#optional-materials-and-components).
+- [Recommendations](#recommendations).
+- [Steps for construction](#steps-for-construction).
+- [Results](#results).
+- [Additional notes](#additional-notes).
 
 ## Materials
+
+ORION is a flexible and modular robot, you can modify as you want. However, for usage purpose, this wiki is oriented to the original design, so before building your robot make sure you have the next materials and components collections.
+
+### Mandatory materials and components
+
+This includes the tools and materials to build the fourth floor ORION model. But do not forget to check optional materials to select a camera module that will be used below.
+
+#### Screws
+
+- M2.5 x 15 mm Bristol head screw: 8 units.
+- M2.5 flat washer: 8 units.
+- M2.5 nut: 8 units.
+- M3 x 5 mm Star button head screw: 4 units.
+- M3 x 5 mm Bristol socket head screw: 28 units.
+- M3 x 6 mm Bristol socket head screw: 8 units.
+- M3 x 8 mm Bristol socket head screw: 54 units.
+- M3 x 10 mm Bristol socket head screw: 20 units.
+- M3 x 10 mm Bristol button head screw: 4 units.
+- M3 x 12 mm Bristol socket head screw: 20 units.
+- M3 x 15 mm Bristol socket head screw: 2 units.
+- M3 hex standoff x 6 mm: 8 units.
+- M3 hex standoff x 10 mm: 22 units.
+- M3 hex standoff x 20 mm: 4 units.
+- M3 nut: 140 units.
+- M3 flat washer: 140 units.
+- M3 lock washer: 4 units.
+- M4 x 6 mm Bristol socket head screw: 6 units.
+- M4 x 10 mm Bristol socket head screw: 16 units.
+- M4 x 12 mm Bristol socket head screw: 18 units.
+- M4 x 16 mm Bristol socket head screw: 16 units.
+- M4 prisoners: 4 units.
+- M4 hex standoff x 20 mm: 4 units.
+- M4 flat washer: 64 units.
+- M4 lock washer: 4 units.
+- M4 nut: 60 units.
+
+#### Components
+
+- Motor support for JGA371-25: 2 units.
+- Motor DC JGA371-25 100/1000 rpm: 2 units.
+- Hex coupling: 2 units.
+- Wheel for hex coupling: 2 units.
+- Caster wheel 1 ": 1 unit.
+- L298N motor driver: 1 unit.
+- 3 state switch 15 A: 1 unit.
+- 18650 batteries (6000 mAh): 6 units.
+- BMS 18650 batteries 20 A: 1 unit.
+- Battery stack 18650 x 3: 2 units.
+- Duplex cable (meter): 2 units.
+- UTP Cable (meter): 2 units.
+- Female-male jumpers 15 cm: 40 units.
+- Male-male jumpers 15 cm: 15 units.
+- LD19 LIDAR: 1 unit.
+- LD19 Serial device: 1 unit.
+- LD19 cable: 1 unit.
+- USB Cable to Micro USB 30 cm: 1 unit.
+- ESP32 Doit Dev Kit 30 pins: 2 units.
+- ESP32 Terminal Adapter 30 pins: 2 units.
+- USB-C cable 30 cm: 1 unit.
+- Servo MG996r: 2 units.
+- Digital touch sensor: 4 units.
+- RPi 4 or RPi 5: 1 unit.
+- Micro SD 64 GB: 1 unit.
+- Heat sinks for RPi: 1 unit.
+- USB Hub 4 outputs: 1 unit.
+- USB - C cable 10 cm: 1 unit.
+- ILI9225 Screen: 1 unit.
+- Female Jack connector: 1 unit.
+- Charger/source to Jack 12 V 5 A: 1 unit.
+
+
+#### Manufactured elements
+
+- Complete plates: 4 units.
+- Half plate: 1 unit.
+- Servo wall: 2 units.
+- F LIDAR wall: 2 units.
+- L LIDAR wall: 2 units.
+- Regulator wall: 1 unit.
+- Batteries wall: 1 unit.
+- Curve wall: 2 units.
+- Speaker back wall: 1 unit.
+- Screen wall: 2 units.
+- RPi wall: 1 unit.
+- Screen Support Half 1: 1 unit.
+- Screen Support Half 2: 1 unit.
+- Regulator Support: 1 unit.
+- Simple arm: 2 units.
+- Custom spacer 10 x 80: 16 units.
+- Servo connection: 2 units.
+- Touch senor support: 4 units.
+
+#### Tools
+
+- Bristol kit.
+- Bristol single wrenches.
+- Pliers.
+- Hammer.
+- Thin pliers.
+- Soldering iron.
+- Soldering iron support.
+- Tin (with flux).
+- Wire stripping.
+- Multi-meter or DVM.
+- Insulate tape.
+- Scissors.
+- Black marker.
+- Screwdriver kit.
+- 3D printer (optional as you can pay in a workshop).
+- Lasser cutter (optional as you can pay in a workshop).
+
+
+### Optional components and materials
+
+#### OS30A camera selection
+
+If you choose to use the OS30A RGBD Camera, you will also need to prepare:
+
+- M3 x 12 mm Bristol Socket Head Screw: 2 units.
+- M3 x 8 mm Bristol Socket Head Screw: 2 units.
+- M3 flat washer: 2 units.
+- M3 nut: 2 units.
+- OS30A custom support: 1 unit.
+- OS30A camera (with cable): 1 unit.
+
+
+#### ASTRA S camera selection
+
+If you choose to use the ASTRA S RGBD Camera, you will also need to prepare:
+
+- 1/4" screw x  1/2": 1 unit.
+- ASTRA S camera: 1 unit.
+
+#### G Mov module and A010
+
+If you preferto use multiple camara devices, one depth camera (Maixsense A010) and one standard camera (RPi Camera), you can include the next elements:
+
+
+- [G-Mov Module](https://github.com/DanielFLopez1620/G-Mov_Project/tree/main): 1 unit.
+- Maixsense A010: 1 unit.
+- Maixsense custom support: 1 unit.
+- M3 x 12 mm Bristol Socket Head Screw: 2 units.
+- M3 x 8 mm Bristol Socket Head Screw: 2 units.
+- M3 flat washer: 4 units.
+- M3 nut: 4 units.
+- Female-male jumper 15 cm: 4 units.
+- Male-male jumper 15 cm: 4 units.
+
+Go to [Index](#index)
 
 ## Recommendations
 
 1. It is recommended to use screws for Bristol wrenches, as the project is intended to allow modifications this type of screw is better in preventing wear and tear of the head.
 2. It is recommended the usage of washers as the materials recommended for the project are MDF (wood) and PLA (or other polymeric materials for 3D printing).
+3. You can replace the Bristol socked head screws for Bristol button head screws. However, if there are specifications to use button head screws, you cannot do the change to socked head screws.
+4. All the pieces (platforms, spacers, supports and walls) can be 3D printed with PLA or PETG. But if you prefer so, you can use cut the platforms and walls with laser.
+
+Go to [Index](#index)
 
 ## Steps for construction
+
+The following steps are based on the ORION 1.3.2 hardware version. There may be changes that will be highlighted for future versions, this notes can be found in some steps or in the [Additional notes](#additional-notes) section.
 
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 001</b>
@@ -145,6 +304,9 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
   <p>Put the car aside and let's prepare the spacers, prepare a 10 x 80 custom spacer with four M3 nuts, also consider a hammer and pliers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P025.jpg" width="400"/><br/>
 </div>
+
+Go to [Index](#index)
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 026</b>
   <p>With the help of the pliers, insert one M3 nut on the base lateral slots. If it doesn't fit due to tolerance issues, you can heat the nut a little and then place it. Be careful with this process.</p>
@@ -270,6 +432,9 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
   <p>Weld the output (+/-) ports of the BMS, this allow us to input energy to the batteries when charging but also generate an output for our robot, the state will depend on the 3 state switch used below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P050.jpg" width="400"/><br/>
 </div>
+
+Go to [Index](#index)
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 051</b>
   <p>Add protection to the connection in order to prevent electrical issues.</p>
@@ -398,6 +563,9 @@ For more information on changes of the energy stack, check the [Additional comme
   <p>Prepare more duplex cable, this time at least 35 cm, expose the tips at one side of the wire with a wire stripper and weld them.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P075.jpg" width="400"/><br/>
 </div>
+
+Go to [Index](#index)
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 076</b>
   <p>Insert the cable you just prepared to the output of the regulator.</p>
@@ -523,6 +691,9 @@ For more information on changes of the energy stack, check the [Additional comme
   <p>Weld and add tin to the tips of the duplex cable at the output of the regulator. Then solder the cables as mentioned in the previous step</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P100.jpg" width="400"/><br/>
 </div>
+
+Go to [Index](#index)
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 101</b>
   <p>With a multi-meter or DVM check continuity from the regulator to the tips of the welded wirs.</p>
@@ -648,6 +819,9 @@ For more information on changes of the energy stack, check the [Additional comme
   <p>Repeat the process for the second spacer, in this case, check that you can easily move the LIDAR's cable to pass along this support, if not move the insulate tape.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P125.jpg" width="400"/><br/>
 </div>
+
+Go to [Index](#index)
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 126</b>
   <p>Repeat the process of installation of the other two custom spacers.</p>
@@ -776,6 +950,10 @@ For more information on the G-Mov module, check the [G-Mov Project Github Reposi
   <p>Prepare four M3 nuts and four M3 flat washers, and do not forget he G-Mov module.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P150.jpg" width="400"/><br/>
 </div>
+
+
+Go to [Index](#index)
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 151</b>
   <p>Before moving on, make sure that both pairs of power cables are there too. You can insulate tape to keep them in place with the custom spacer.</p>
@@ -902,6 +1080,9 @@ order to better placement.</p>
   <p>Prepare two digital touch sensor, two touch sensor supports, four M2.5 x 16 mm socket head screws, four M2.5 nuts, four M2.5 flat washers and six cables (it is recommended that they are 2 blacks, two reds and two green/blue).</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P175.jpg" width="400"/><br/>
 </div>
+
+Go to [Index](#index)
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 176</b>
   <p>Connect the cables following that red ones are for 5 V, black ones for GND and green/blue ones are for signal. This may vary if you do not use the same sensors as suggested on the list and it will also affect that the supports won't fit.</p>
@@ -1027,6 +1208,10 @@ order to better placement.</p>
   <p>Connect the speaker jack and power cables.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P200.jpg" width="400"/><br/>
 </div>
+
+
+Go to [Index](#index)
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 201</b>
   <p>Connect the LIDAR USB cable, if it too long, tangle it and ensure it with insulate tape.</p>
@@ -1155,6 +1340,9 @@ For more details on the connection, check the [ILI9225 Wiki](https://github.com/
   <p>Prepare the back plate of the third floor (a standard front wall if using RPi4 or the speaker front wall if using the RPi5), four M3 x 8 mm socket head screws, four M3 flat washers and four M3 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P225.jpg" width="400"/><br/>
 </div>
+
+Go to [Index](#index)
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 226</b>
   <p>Place the plate as shown in the image below, you can also use this plate for the RPi4 version in case you want to manually control volume of the dual speakers.</p>
@@ -1245,3 +1433,13 @@ For more details on the connection, check the [ILI9225 Wiki](https://github.com/
   <p>And you are done, you are ready to start and play with your own ORION.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P243.jpg" width="400"/><br/>
 </div>
+
+Go to [Index](#index)
+
+## Results
+
+Go to [Index](#index)
+
+## Additional notes
+
+Go to [Index](#index)
