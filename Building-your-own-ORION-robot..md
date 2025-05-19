@@ -1,4 +1,4 @@
-# Building ORION 1.3.2
+# Building your own ORION
 
 Here you can find the collection of resources to build your own ORION robot:
 
@@ -1054,191 +1054,194 @@ order to better placement.</p>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 206</b>
-  <p>Info...</p>
+  <p>Now, add the wires of the accelerometer of the G-Mov module to the RPI. The pins are 5V, GND, SDA, SCL. In this case, the red wire corresponds to the 5V, the black one to the GND, the blue one to SCL and the green one to SDA.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P206.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 207</b>
-  <p>Info...</p>
+  <p>Also, connect the signal wire of the G-Mov module, connect this to the GPIO 16.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P207.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 208</b>
-  <p>Info...</p>
+  <p>Connect the signal wires (green) of the two already installed modules. Also, prepare two additional male-female cables of at least 15 cm. The connections of the touch sensors to the ESP32 would be: Right lower sensor D2, right upper sensor D4, left lower sensor D35, left upper sensor D34.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P208.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 209</b>
-  <p>Info...</p>
+  <p>Prepare your tools for welding and more cable/wires.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P209.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 210</b>
-  <p>Info...</p>
+  <p>Cut the duplex power cable to be a little higher than the column. Make sure the robot is off or you may provoke a short circuit with your tool.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P210.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 211</b>
-  <p>Info...</p>
+  <p>After you have made the cut, start thee robot and check the polarity if you have forgotten it or the mark is gone. Then mark it again to not forget about it.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P211.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 212</b>
-  <p>Info...</p>
+  <p>Also, ensure with the multimeter that the voltage isn't higher of 5.1 V as you may damage the RPi.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P212.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 213</b>
-  <p>Info...</p>
+  <p>With the help of wire strippers, expose the tips of the touch sensors' power cables.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P213.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 214</b>
-  <p>Info...</p>
+  <p>Let's weld the 5V contacts on this floor. However, you should add two more red cables (at least of 10 cm) for the pending touch sensors and connect and additional cable to power on the robot pin (yellow on the image). Once they are ready, tangle them and weld them with the positive cable of the duplex.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P214.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 215</b>
-  <p>Info...</p>
+  <p>After welding, make sure it is strong enough.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P215.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 216</b>
-  <p>Info...</p>
+  <p>Repeat the process for the - or GND wires, do not forget to add the two additional GND cables for the touch sensors and the GND for the USB-C connector.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P216.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 217</b>
-  <p>Info...</p>
+  <p>Prepare a USB C male port that allows between 3 A - 5 A of current, weld the inputs. We won't use the data pins.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P217.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 218</b>
-  <p>Info...</p>
+  <p>Insulate the connections we just made (USB C male connector and 5V/GND welds).</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P218.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 219</b>
-  <p>Info...</p>
-  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P219.jpg" width="400"/><br/>
-</div>
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <b>Step 220</b>
-  <p>Info...</p>
+  <p>Prepare the screen ILI9225 and 8 male-female wires.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P220.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
-  <b>Step 221</b>
-  <p>Info...</p>
+  <b>Step 220</b>
+  <p>Proceed to connect the cables as shown in the image.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P221.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
-  <b>Step 222</b>
-  <p>Info...</p>
+  <b>Step 221</b>
+  <p>Then, make the connections to the ESP32. If the image is not clear, check the next step.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P222.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
+  <b>Step 222</b>
+  <p>Here is another view of the connections, made separately of the robot.</p>
+  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P219.jpg" width="400"/><br/>
+</div>
+
+For more details on the connection, check the [ILI9225 Wiki](https://github.com/Nkawu/TFT_22_ILI9225/wiki#connecting-tft-to-an-esp32) for ESP32 connections.
+
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 223</b>
-  <p>Info...</p>
+  <p>Prepare teh screen support and four M3 x 10 mm socket head screws, with four M4 flat washers and four M4 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P223.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 224</b>
-  <p>Info...</p>
+  <p>Connect the screen to the support by using the elements mentioned in the previous step, be careful to not disconnect the screen.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P224.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 225</b>
-  <p>Info...</p>
+  <p>Prepare the back plate of the third floor (a standard front wall if using RPi4 or the speaker front wall if using the RPi5), four M3 x 8 mm socket head screws, four M3 flat washers and four M3 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P225.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 226</b>
-  <p>Info...</p>
+  <p>Place the plate as shown in the image below, you can also use this plate for the RPi4 version in case you want to manually control volume of the dual speakers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P226.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 227</b>
-  <p>Info...</p>
+  <p>Prepare the screen walls and eight M3 x 8 mm socket head screws.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P227.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 228</b>
-  <p>Info...</p>
+  <p>Start by adding one as shown in the image below. Repeat the process on the other side.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P228.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 229</b>
-  <p>Info...</p>
+  <p>Prepare a half plate, four M4 x 12 mm screws, four M4 flat washers and four M4 nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P229.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 230</b>
-  <p>Info...</p>
+  <p>Place the last floor and make sure to pass the touch sensor wires through the holes specified below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P230.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 231</b>
-  <p>Info...</p>
+  <p>Add the M4 screw to one corner to ensure the floor. If the access is difficult, consider using pliers or a magnet, be careful with the rest of the wires.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P231.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 232</b>
-  <p>Info...</p>
+  <p>Repeat the process for every corner of the robot.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P232.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 233</b>
-  <p>Info...</p>
+  <p>Prepare the last two touch sensors.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P233.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 234</b>
-  <p>Info...</p>
+  <p>Connect the touch sensors properly.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P234.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 235</b>
-  <p>Info...</p>
+  <p>Prepare the touch sensor supports, four M2.5 x 16 mm socket head screws, four M2.5 flat washers and four M2.5 nuts. Make the connections and tighten them.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P235.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 236</b>
-  <p>Info...</p>
+  <p>Prepare two screen joints, four M3 x 12 mm socket head screws, four M3 nuts and eight M3 flat washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P236.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 237</b>
-  <p>Info...</p>
+  <p>Add the joints to the screen with the help of two screws, two nuts and four washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P237.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 238</b>
-  <p>Info...</p>
+  <p>Place the screen support as shown in the image. Also, check that the touch sensor are well placed.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P238.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 239</b>
-  <p>Info...</p>
+  <p>Add the screws to place the joints on the last floor, if you do not reach, help you with a magned or thin pliers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P239.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 240</b>
-  <p>Info...</p>
+  <p>Search for a jack female connector and prepare a screwdriver.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P240.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 241</b>
-  <p>Info...</p>
+  <p>Make the connections, do not forget to double-check polarity, and place it. You can use hot glue to keep it in position.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P241.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 242</b>
-  <p>Info...</p>
+  <p>Prepare the RPi wall and four M3 x 8 mm screws. Place this last wall.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P242.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 243</b>
-  <p>Info...</p>
+  <p>And you are done, you are ready to start and play with your own ORION.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P243.jpg" width="400"/><br/>
 </div>
