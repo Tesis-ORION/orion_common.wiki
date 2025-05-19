@@ -7,6 +7,7 @@ Here you can find the collection of resources to build your own ORION robot:
 - [Materials](#materials).
   - [Mandatory materials](#mandatory-materials-and-components).
   - [Optional materials](#optional-materials-and-components).
+- [Costs](#costs)
 - [Recommendations](#recommendations).
 - [Steps for construction](#steps-for-construction).
 - [Results](#results).
@@ -22,88 +23,97 @@ This includes the tools and materials to build the fourth floor ORION model. But
 
 #### Screws
 
-- M2.5 x 15 mm Bristol head screw: 8 units.
-- M2.5 flat washer: 8 units.
-- M2.5 nut: 8 units.
-- M3 x 5 mm Star button head screw: 4 units.
-- M3 x 5 mm Bristol socket head screw: 28 units.
-- M3 x 6 mm Bristol socket head screw: 8 units.
-- M3 x 8 mm Bristol socket head screw: 54 units.
-- M3 x 10 mm Bristol socket head screw: 20 units.
-- M3 x 10 mm Bristol button head screw: 4 units.
-- M3 x 12 mm Bristol socket head screw: 20 units.
-- M3 x 15 mm Bristol socket head screw: 2 units.
-- M3 hex standoff x 6 mm: 8 units.
-- M3 hex standoff x 10 mm: 22 units.
-- M3 hex standoff x 20 mm: 4 units.
-- M3 nut: 140 units.
-- M3 flat washer: 140 units.
-- M3 lock washer: 4 units.
-- M4 x 6 mm Bristol socket head screw: 6 units.
-- M4 x 10 mm Bristol socket head screw: 16 units.
-- M4 x 12 mm Bristol socket head screw: 18 units.
-- M4 x 16 mm Bristol socket head screw: 16 units.
-- M4 prisoners: 4 units.
-- M4 hex standoff x 20 mm: 4 units.
-- M4 flat washer: 64 units.
-- M4 lock washer: 4 units.
-- M4 nut: 60 units.
+| **Element**                                  | **Units** |
+|---------------------------------------------|-----------|
+| M2.5 x 15 mm Bristol head screw             | 8         |
+| M2.5 flat washer                            | 8         |
+| M2.5 nut                                    | 8         |
+| M3 x 5 mm Star button head screw            | 4         |
+| M3 x 5 mm Bristol socket head screw         | 28        |
+| M3 x 6 mm Bristol socket head screw         | 8         |
+| M3 x 8 mm Bristol socket head screw         | 54        |
+| M3 x 10 mm Bristol socket head screw        | 20        |
+| M3 x 10 mm Bristol button head screw        | 4         |
+| M3 x 12 mm Bristol socket head screw        | 20        |
+| M3 x 15 mm Bristol socket head screw        | 2         |
+| M3 hex standoff x 6 mm                      | 8         |
+| M3 hex standoff x 10 mm                     | 22        |
+| M3 hex standoff x 20 mm                     | 4         |
+| M3 nut                                      | 140       |
+| M3 flat washer                              | 140       |
+| M3 lock washer                              | 4         |
+| M4 x 6 mm Bristol socket head screw         | 6         |
+| M4 x 10 mm Bristol socket head screw        | 16        |
+| M4 x 12 mm Bristol socket head screw        | 18        |
+| M4 x 16 mm Bristol socket head screw        | 16        |
+| M4 prisoners                                | 4         |
+| M4 hex standoff x 20 mm                     | 4         |
+| M4 flat washer                              | 64        |
+| M4 lock washer                              | 4         |
+| M4 nut                                      | 60        |
+
 
 #### Components
 
-- Motor support for JGA371-25: 2 units.
-- Motor DC JGA371-25 100/1000 rpm: 2 units.
-- Hex coupling: 2 units.
-- Wheel for hex coupling: 2 units.
-- Caster wheel 1 ": 1 unit.
-- L298N motor driver: 1 unit.
-- 3 state switch 15 A: 1 unit.
-- 18650 batteries (6000 mAh): 6 units.
-- BMS 18650 batteries 20 A: 1 unit.
-- Battery stack 18650 x 3: 2 units.
-- Duplex cable (meter): 2 units.
-- UTP Cable (meter): 2 units.
-- Female-male jumpers 15 cm: 40 units.
-- Male-male jumpers 15 cm: 15 units.
-- LD19 LIDAR: 1 unit.
-- LD19 Serial device: 1 unit.
-- LD19 cable: 1 unit.
-- USB Cable to Micro USB 30 cm: 1 unit.
-- ESP32 Doit Dev Kit 30 pins: 2 units.
-- ESP32 Terminal Adapter 30 pins: 2 units.
-- USB-C cable 30 cm: 1 unit.
-- Servo MG996r: 2 units.
-- Digital touch sensor: 4 units.
-- RPi 4 or RPi 5: 1 unit.
-- Micro SD 64 GB: 1 unit.
-- Heat sinks for RPi: 1 unit.
-- USB Hub 4 outputs: 1 unit.
-- USB - C cable 10 cm: 1 unit.
-- ILI9225 Screen: 1 unit.
-- Female Jack connector: 1 unit.
-- Charger/source to Jack 12 V 5 A: 1 unit.
+| **Element**                                 | **Units** |
+|--------------------------------------------|-----------|
+| Motor support for JGA371-25                 | 2         |
+| Motor DC JGA371-25 100/1000 rpm             | 2         |
+| Hex coupling                                | 2         |
+| Wheel for hex coupling                      | 2         |
+| Caster wheel 1 "                            | 1         |
+| L298N motor driver                          | 1         |
+| 3 state switch 15 A                         | 1         |
+| 18650 batteries (6000 mAh)                  | 6         |
+| BMS 18650 batteries 20 A                    | 1         |
+| Battery stack 18650 x 3                     | 2         |
+| Duplex cable (meter)                        | 2         |
+| UTP Cable (meter)                           | 2         |
+| Female-male jumpers 15 cm                   | 40        |
+| Male-male jumpers 15 cm                     | 15        |
+| LD19 LIDAR                                  | 1         |
+| LD19 Serial device                          | 1         |
+| LD19 cable                                  | 1         |
+| USB Cable to Micro USB 30 cm                | 1         |
+| ESP32 Doit Dev Kit 30 pins                  | 2         |
+| ESP32 Terminal Adapter 30 pins              | 2         |
+| USB-C cable 30 cm                           | 1         |
+| Servo MG996r                                | 2         |
+| Digital touch sensor                        | 4         |
+| RPi 4 or RPi 5                              | 1         |
+| Micro SD 64 GB                              | 1         |
+| Heat sinks for RPi                          | 1         |
+| USB Hub 4 outputs                           | 1         |
+| USB - C cable 10 cm                         | 1         |
+| ILI9225 Screen                              | 1         |
+| Female Jack connector                       | 1         |
+| Charger/source to Jack 12 V 5 A             | 1         |
+
 
 
 #### Manufactured elements
 
-- Complete plates: 4 units.
-- Half plate: 1 unit.
-- Servo wall: 2 units.
-- F LIDAR wall: 2 units.
-- L LIDAR wall: 2 units.
-- Regulator wall: 1 unit.
-- Batteries wall: 1 unit.
-- Curve wall: 2 units.
-- Speaker back wall: 1 unit.
-- Screen wall: 2 units.
-- RPi wall: 1 unit.
-- Screen Support Half 1: 1 unit.
-- Screen Support Half 2: 1 unit.
-- Regulator Support: 1 unit.
-- Simple arm: 2 units.
-- Custom spacer 10 x 80: 16 units.
-- Servo connection: 2 units.
-- Touch senor support: 4 units.
+| **Element**                   | **Units** | **Process**            |
+|------------------------------|-----------|-------------------------|
+| Complete plates              | 4         | 3D Print / Laser cut   |
+| Half plate                   | 1         | 3D Print / Laser cut   |
+| Servo wall                   | 2         | 3D Print / Laser cut   |
+| F LIDAR wall                 | 2         | 3D Print / Laser cut   |
+| L LIDAR wall                 | 2         | 3D Print / Laser cut   |
+| Regulator wall               | 1         | 3D Print / Laser cut   |
+| Batteries wall               | 1         | 3D Print / Laser cut   |
+| Curve wall                   | 2         | 3D Print / Laser cut   |
+| Speaker back wall            | 1         | 3D Print / Laser cut   |
+| Screen wall                  | 2         | 3D Print / Laser cut   |
+| RPi wall                     | 1         | 3D Print / Laser cut   |
+| Screen Support Half 1        | 1         | 3D Print               |
+| Screen Support Half 2        | 1         | 3D Print               |
+| Regulator Support            | 1         | 3D Print               |
+| Simple arm                   | 2         | 3D Print               |
+| Custom spacer 10 x 80        | 16        | 3D Print               |
+| Servo connection             | 2         | 3D Print               |
+| Touch sensor support         | 4         | 3D Print               |
+
 
 #### Tools
 
@@ -131,37 +141,60 @@ This includes the tools and materials to build the fourth floor ORION model. But
 
 If you choose to use the OS30A RGBD Camera, you will also need to prepare:
 
-- M3 x 12 mm Bristol Socket Head Screw: 2 units.
-- M3 x 8 mm Bristol Socket Head Screw: 2 units.
-- M3 flat washer: 2 units.
-- M3 nut: 2 units.
-- OS30A custom support: 1 unit.
-- OS30A camera (with cable): 1 unit.
-
+| **Element**                         | **Units** | **Process**            |
+|------------------------------------|-----------|-------------------------|
+| M3 x 12 mm Bristol Socket Head Screw | 2         |                         |
+| M3 x 8 mm Bristol Socket Head Screw  | 2         |                         |
+| M3 flat washer                      | 2         |                         |
+| M3 nut                              | 2         |                         |
+| OS30A custom support                | 1         | 3D Print               |
+| OS30A camera (with cable)           | 1         |                         |
 
 #### ASTRA S camera selection
 
 If you choose to use the ASTRA S RGBD Camera, you will also need to prepare:
 
-- 1/4" screw x  1/2": 1 unit.
-- ASTRA S camera: 1 unit.
+| **Element**             | **Units** | **Comment**            |
+|------------------------|-----------|-------------------------|
+| 1/4" screw x 1/2"      | 1         |                         |
+| ASTRA S camera         | 1         |                         |
+
 
 #### G Mov module and A010
 
 If you preferto use multiple camara devices, one depth camera (Maixsense A010) and one standard camera (RPi Camera), you can include the next elements:
 
+| **Element**                         | **Units** | **Comment**            |
+|------------------------------------|-----------|-------------------------|
+| [G-Mov Module](https://github.com/DanielFLopez1620/G-Mov_Project/tree/main)                        | 1         | Check link to build it  |
+| Maixsense A010                      | 1         |                         |
+| Maixsense custom support           | 1         | 3D Print              |
+| M3 x 12 mm Bristol Socket Head Screw | 2         |                         |
+| M3 x 8 mm Bristol Socket Head Screw  | 2         |                         |
+| M3 flat washer                      | 4         |                         |
+| M3 nut                              | 4         |                         |
+| Female-male jumper 15 cm           | 4         |                         |
+| Male-male jumper 15 cm             | 4         |                         |
 
-- [G-Mov Module](https://github.com/DanielFLopez1620/G-Mov_Project/tree/main): 1 unit.
-- Maixsense A010: 1 unit.
-- Maixsense custom support: 1 unit.
-- M3 x 12 mm Bristol Socket Head Screw: 2 units.
-- M3 x 8 mm Bristol Socket Head Screw: 2 units.
-- M3 flat washer: 4 units.
-- M3 nut: 4 units.
-- Female-male jumper 15 cm: 4 units.
-- Male-male jumper 15 cm: 4 units.
+#### Notes on RPi usage
+
+Keep in mind the next when working with the Raspberry Pis
+
+In case you are working with the RPi4, it is recommended to use the a small double speaker (for stereo) with jack. This implies to change the curve wall to the curve wall that contains the sound holes on it, also the back wall won't can be a default wall.
+
+In case you are working with the RPi5, it doesn't have a jack port, so you need a small speaker. This causes to use the simple curve wall and add the speaker wall to the back of the robot.
+
+Both recommendatiosn are present in the tables of cost below.
 
 Go to [Index](#index)
+
+## Costs
+
+### Required elements
+
+### Optional elements
+
+### Processes
 
 ## Recommendations
 
