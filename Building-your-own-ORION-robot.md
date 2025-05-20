@@ -1,5 +1,12 @@
 # Building your own ORION
 
+<div style="display: inline-block; text-align: center; margin: 10px;">
+  <b>Let me introduce you to ORION!</b>
+  <p>A HRI robot for ROS2 Jazzy!</p>
+  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A059.jpg" width="400"/><br/>
+</div>
+
+
 ## Index
 
 Here you can find the collection of resources to build your own ORION robot:
@@ -498,7 +505,7 @@ Go to [Index](#index)
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P041.jpg" width="400"/><br/>
 </div>
 
-For accessing the changes, go to the [Additional notes](#additional-notes) section or go directly to the [Modifying your ORION]() wiki page.
+For accessing the changes, go to the [Additional notes](#additional-notes) section or go directly to the [Modifying your ORION](https://github.com/Tesis-ORION/orion_common/wiki/Modifications-of-newer-versions-of-ORION) wiki page.
 
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 042</b>
@@ -1560,6 +1567,21 @@ Other photos of the robot you can check with are:
 
 - Version 1.3.2:
 
+<div style="display: inline-block; text-align: center; margin: 10px;">
+  <b>Let's have one view</b>
+  <p>A little shutdown...</p>
+  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A055.jpg" width="400"/><br/>
+</div>
+
+
+- Version 1.3.4:
+<div style="display: inline-block; text-align: center; margin: 10px;">
+  <b>Let's have another view...</b>
+  <p>It is better</p>
+  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A058.jpg" width="400"/><br/>
+</div>
+
+
 Go to [Index](#index)
 
 ## Additional notes
@@ -1573,6 +1595,6 @@ Check the changes below as they are modifications made to the version 1.3.2 in o
 - The stack of batteries was replaced, from 6 batteries to 12 batteries, as the charge of the robot with the RPi4 was only about 40 minutes and for the RPi5 wasn't even enough.
 - Now, it is recommended to use the USB-C 5 A port to weld the RPi connector after the changes of batteries.
 
-For more details, check the [Modifications to your ORION robot]() wiki page.
+For more details, check the [Modifications to your ORION robot](https://github.com/Tesis-ORION/orion_common/wiki/Modifications-of-newer-versions-of-ORION) wiki page.
 
 Go to [Index](#index)
