@@ -38,18 +38,18 @@ This includes the tools and materials to build the fourth floor ORION model. But
 | M3 x 15 mm Bristol socket head screw        | 2         |
 | M3 hex standoff x 6 mm                      | 8         |
 | M3 hex standoff x 10 mm                     | 22        |
-| M3 hex standoff x 20 mm                     | 4         |
+| M3 hex standoff x 20 mm                     | 8         |
 | M3 nut                                      | 140       |
 | M3 flat washer                              | 140       |
-| M3 lock washer                              | 4         |
+| M3 lock washer                              | 8         |
 | M4 x 6 mm Bristol socket head screw         | 6         |
 | M4 x 10 mm Bristol socket head screw        | 16        |
 | M4 x 12 mm Bristol socket head screw        | 18        |
 | M4 x 16 mm Bristol socket head screw        | 16        |
 | M4 prisoners                                | 4         |
-| M4 hex standoff x 20 mm                     | 4         |
+| M4 hex standoff x 20 mm                     | 8         |
 | M4 flat washer                              | 64        |
-| M4 lock washer                              | 4         |
+| M4 lock washer                              | 8         |
 | M4 nut                                      | 60        |
 
 
@@ -88,7 +88,7 @@ This includes the tools and materials to build the fourth floor ORION model. But
 | ILI9225 Screen                              | 1         |
 | Female Jack connector                       | 1         |
 | Charger/source to Jack 12 V 5 A             | 1         |
-| LM2596 Step Down Regulator                  | 1         |
+| XH-M404 Voltage Regulator Module            | 1         |
 
 
 #### Manufactured elements
@@ -219,8 +219,8 @@ DISCLAIMER: All the prices are in USD as the 19th May 2025. Also, neither of the
 | M3 Bristol Screw Kit 2240 PCS            |     23.99     |     1    |   23.99     | [Amazon](https://www.amazon.com/Kadrick-M3-Assortment-M3x4MM-35MM-Printing/dp/B0CQNN6NY3/ref=sr_1_4?sr=8-4)                                                |
 | M4 Bristol Screw Kit 1400 PCS            |     26.99     |     1    |   26.99     | [Amazon](https://www.amazon.com/Kadrick-M4-Assortment-M4x6MM-40MM-M3/dp/B0CQNPWSG4/ref=sr_1_4?sr=8-4)                                                |
 | M3 Brass Standoffs Kit                   |     17.99     |     1    |   17.99     | [Amazon](https://www.amazon.com/Csdtylh-Male-Female-Standoff-Stainless-Assortment/dp/B06Y5TJXY1/ref=sr_1_3?sr=8-3)                                                |
-| LM2596 Step Down Regulator               |     6.99     |     1    |   6.99     | [Amazon](https://www.amazon.com/Seloky-Adjustable-Step-Down-Converter-Voltmeter/dp/B0DM946DHG/ref=sr_1_5?sr=8-5)                                                |
-|                                          |               |   Total  |  386.18     |                                                                    |
+| XH-M404 Voltage Regulator Module         |     9.99      |     1    |   9.99     | [Amazon](https://www.amazon.com/DAOKI-Regulator-Converter-Xl4016E1-Adjustable/dp/B07X8XPXP7/ref=sr_1_5?sr=8-5)                                                |
+|                                          |               |   Total  |  389.18     |                                                                    |
 
 Additionally, if you choose the RPi4, consider the next:
 
@@ -258,6 +258,8 @@ On one hand, with only 3D print, you may need between 750 gr to 1500 gr accordin
 
 On the other hand, if we cut the platforms and walls from MDF (wood) with laser, it can be used 1 m² of material with a stimated cost of [45 USDs](https://articulo.mercadolibre.com.co/MCO-619715581-lamina-tabla-madera-mdf-50-x-50-cm-x-5-unidades-_JM?searchVariation=83367775807#polycard_client=search-nordic&searchVariation=83367775807&position=39&search_layout=stack&type=item&tracking_id=4c45ce1a-0ed3-4007-afe6-bcfa04d6356b) and a process of cutting with a cost of 40 USD, it leaves only to print almost 300 gr.
 
+Go to [Index](#index)
+
 ## Recommendations
 
 1. It is recommended to use screws for Bristol wrenches, as the project is intended to allow modifications this type of screw is better in preventing wear and tear of the head.
@@ -284,6 +286,7 @@ The following steps are based on the ORION 1.3.2 hardware version. There may be 
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 003</b>
   <p>With the help of pliers and a Bristol wrench, install the first motor support as shown in the image below. Make sure to tighten the screws strong enough to prevent vibrations as this can lead to fails with the movement of the robot.</p>
+  <p><b>Update: </b> For version 1.5.1, the tolerance of the holes was fixed. If it doesn't fit with the four holes, make sure to thighten at least two and then expand the other holes to out the spacer by using a motor tool or a sand paper. Be careful as if you shatter too much material the control algorithms for the robot may fail.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P003.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -342,18 +345,24 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 014</b>
   <p>Let's move on to the caster wheel, prepare your 1" caster wheel, four M4 hex standoffs female-male x 20 mm (better if they are not plastic), four M4 x 6 mm socket head screws, four M4 nuts, four M4 lock washers and four M4 flat washers. There is the possibility to exchange the M4 components into M3 if you do not have them. However, this implies to double up the number of flat washers.</p>
+  <p><b>Update: </b> For version 1.5.1, the complete platform was modified to allow the option to add one (centered) or two (by the sides) of the caster wheel. If you want to add two caster wheel, double up the elements mentioned above.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P014.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 015</b>
   <p>Start by adding the M4 x 6 mm screws and the M4 flat washers to the spaces shown in the image below. Then, incorporate the hex spacers, tighten as strong as you can as this is one of the components that vibrate the most. If you are using M3 screws, it is recommended to add the flat washers on both sides.</p>
+  <p><b>Update: </b> For version 1.5.1, if you want to install two caster wheels, search for the laterals M4 holes, there would be three were you can place the caster wheel following the same screw adjustment.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P015.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 016</b>
   <p>Add the caster wheel, and then add the lock washers and the nuts, tighten with the help of pliers.</p>
+  <p><b>Update: </b> For version 1.5.1, repeat the process for the other caster wheel.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P016.jpg" width="400"/><br/>
 </div>
+
+If you want to know more about the changes implemented, check the [Additional notes](#additional-notes) section.
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 017</b>
   <p>Prepare the motor driver, four M3 hex standoff female-male x 10 mm, four M3 flat washers, four M3 nuts and four M3 x 5 mm socket head screws.</p>
@@ -372,13 +381,18 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 020</b>
   <p>Prepare the energy regulator, the regulator support, four M3 round spacers x 5 mm, six M3 nuts, six M3 washers, four M3 x 12 mm socket head screws and two M3 x 10 mm socket head screws. </p>
+  <p><b>Update: </b> For version 1.5.1, the regulator was changed from the LM2596 to the XH-M404 to hold more current and promote a better heat dissipation.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P020.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 021</b>
-  <p>Install the regulator support by using the holles showed in the image below and adding the M3 x 10 mm screws with the nut and washer properly.</p>
+  <p>Install the regulator support by using the holes showed in the image below and adding the M3 x 10 mm screws with the nut and washer properly.</p>
+  <p><b>Update: </b> For version 1.5.1, you do not need the round spacers and you may just use the two upper holes of the regulator as this one is bigger but still fits on the robot.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P021.jpg" width="400"/><br/>
 </div>
+
+For more information about the regulator change, check the [Additional Notes](#additional-notes) section.
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 022</b>
   <p>Add the regulator by connecting it to the spacers, and then passing the M3 x 12 mm screw through, finally attaching them with the screw and nuts.</p>
@@ -480,8 +494,12 @@ Go to [Index](#index)
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 041</b>
   <p>Put the wall we just mounted to a side, and prepare the next components: six 18650 batteries, 2 battery holders (x3), a BMS module for 18650 batteries with capacity of 20 A, cable, tin (or solder), wire strippers and soldering iron.</p>
+  <p><b>Update: </b> For version 1.5.1, the stack battery was changed, it is recommended you use the new one so it can work with the RPi5 and it can last longer for the RPi4. Then skip until step 61.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P041.jpg" width="400"/><br/>
 </div>
+
+For accessing the changes, go to the [Additional notes](#additional-notes) section or go directly to the [Modifying your ORION]() wiki page.
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 042</b>
   <p>Start the soldering iron, clean it and prepare your workspace. It is recommended to use tin with flux included.</p>
@@ -714,6 +732,7 @@ Go to [Index](#index)
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 086</b>
   <p>Add the spacers pointing the opposite side of the LIDAR. Make sure they are tight and ensure using the flat washers with the nuts.</p>
+  <p><b>Update: </b> For version 1.5.1, the ESP32 Terminal Adapter holes may be moved by 2.5 mm - 5 mm towards the LIDAR, this change was implemented so the cable fits better.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P086.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -1389,9 +1408,13 @@ Go to [Index](#index)
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 217</b>
-  <p>Prepare a USB C male port that allows between 3 A - 5 A of current, weld the inputs. We won't use the data pins.</p>
+  <p>Prepare a USB-C male port that allows between 3 A - 5 A of current, weld the inputs. We won't use the data pins.</p>
+  <p><b>Update: </b> For version 1.5.1, it is mandatory to use a port that allows 5 A of current due to the change of the battery stack.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P217.jpg" width="400"/><br/>
 </div>
+
+To check more about the changes, you can go to the [Additional Notes](#additional-notes) section.
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 218</b>
   <p>Insulate the connections we just made (USB C male connector and 5V/GND welds).</p>
@@ -1533,8 +1556,23 @@ Go to [Index](#index)
 
 ## Results
 
+Other photos of the robot you can check with are:
+
+- Version 1.3.2:
+
 Go to [Index](#index)
 
 ## Additional notes
+
+Check the changes below as they are modifications made to the version 1.3.2 in order to improve the robot.
+
+- A space for the servo's cable was added to the servo supports, so it prevents damaging the cable and ease the task of placing the servo.
+- The ESP32 were moved 2.5 mm to the center of the robot, in prevent the USB cable to flexing too much.
+- The LM2596 regulator was changed after having problems with current drown and too much heat, it was replaced by the [XH-M404 Voltage Regulator Module](https://www.amazon.com/DAOKI-Regulator-Converter-Xl4016E1-Adjustable/dp/B07X8XPXP7/ref=sr_1_5?sr=8-5). It uses the same regulator support. However, it only goes attached on the top holes of the support.
+- Now, you can use two caster wheels on the base platform to improve equilibrium of the robot. It was added for another reason, too prevent excessive flexing on the first floor.
+- The stack of batteries was replaced, from 6 batteries to 12 batteries, as the charge of the robot with the RPi4 was only about 40 minutes and for the RPi5 wasn't even enough.
+- Now, it is recommended to use the USB-C 5 A port to weld the RPi connector after the changes of batteries.
+
+For more details, check the [Modifications to your ORION robot]() wiki page.
 
 Go to [Index](#index)
