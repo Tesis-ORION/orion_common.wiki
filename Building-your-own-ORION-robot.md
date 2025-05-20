@@ -88,7 +88,7 @@ This includes the tools and materials to build the fourth floor ORION model. But
 | ILI9225 Screen                              | 1         |
 | Female Jack connector                       | 1         |
 | Charger/source to Jack 12 V 5 A             | 1         |
-
+| LM2596 Step Down Regulator                  | 1         |
 
 
 #### Manufactured elements
@@ -162,7 +162,7 @@ If you choose to use the ASTRA S RGBD Camera, you will also need to prepare:
 
 #### G Mov module and A010
 
-If you preferto use multiple camara devices, one depth camera (Maixsense A010) and one standard camera (RPi Camera), you can include the next elements:
+If you prefer to use multiple camera devices, one depth camera (Maixsense A010) and one standard camera (RPi Camera), you can include the next elements:
 
 | **Element**                         | **Units** | **Comment**            |
 |------------------------------------|-----------|-------------------------|
@@ -215,11 +215,12 @@ DISCLAIMER: All the prices are in USD as the 19th May 2025. Also, neither of the
 |  Digital Capacitive Touch Switch         |      0.85     |     4    |     3.40   | [Amazon](https://www.amazon.com/HiLetgo-TTP223B-Capacitive-Digital-Raspberry/dp/B00HFQEFWQ/ref=sr_1_1?sr=8-1)                                                |
 | USB Hub 3.0 Ports                        |      14.99    |     1    |   14.99    | [Amazon](https://www.amazon.com/UGREEN-Adapter-MacBook-Chromebook-Pixelbook/dp/B07PY87TBD/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY)                                                |
 | ILI9225 TFT LCD Module                   |      12.49    |     1    |   12.49    | [Amazon](https://www.amazon.com/HiLetgo-ILI9225-176x220-Support-Arduino/dp/B00LSG5HI0/ref=sr_1_1?sr=8-1)                                                |
-| Fuente 12 V 5 A Salida DC Jack           |      9.98     |     1    |   9.98      | [Amazon](https://www.amazon.com/Converter-Transformer-100-240v-5-5x2-5mm-Security/dp/B0CW2PJQLJ/ref=sr_1_3?sr=8-3)                                                |
+| Source 12 V 5 A DC Jack Output           |      9.98     |     1    |   9.98      | [Amazon](https://www.amazon.com/Converter-Transformer-100-240v-5-5x2-5mm-Security/dp/B0CW2PJQLJ/ref=sr_1_3?sr=8-3)                                                |
 | M3 Bristol Screw Kit 2240 PCS            |     23.99     |     1    |   23.99     | [Amazon](https://www.amazon.com/Kadrick-M3-Assortment-M3x4MM-35MM-Printing/dp/B0CQNN6NY3/ref=sr_1_4?sr=8-4)                                                |
 | M4 Bristol Screw Kit 1400 PCS            |     26.99     |     1    |   26.99     | [Amazon](https://www.amazon.com/Kadrick-M4-Assortment-M4x6MM-40MM-M3/dp/B0CQNPWSG4/ref=sr_1_4?sr=8-4)                                                |
 | M3 Brass Standoffs Kit                   |     17.99     |     1    |   17.99     | [Amazon](https://www.amazon.com/Csdtylh-Male-Female-Standoff-Stainless-Assortment/dp/B06Y5TJXY1/ref=sr_1_3?sr=8-3)                                                |
-|                                          |               |   Total  |  379.19     |                                                                    |
+| LM2596 Step Down Regulator               |     6.99     |     1    |   6.99     | [Amazon](https://www.amazon.com/Seloky-Adjustable-Step-Down-Converter-Voltmeter/dp/B0DM946DHG/ref=sr_1_5?sr=8-5)                                                |
+|                                          |               |   Total  |  386.18     |                                                                    |
 
 Additionally, if you choose the RPi4, consider the next:
 
@@ -253,9 +254,9 @@ The optional elements, mainly refer to the cameras, you can select one from:
 
 As mentioned above, ORION can be build using 3D print processes and/or laser cut.
 
-On one hand, with only 3D print, you may need between 750 gr to 1500 gr according how to specify to print the pieces. The cost of a 1Kg of PLA is 16.99 USB ([White PLA of ELEGOO](https://www.amazon.com/ELEGOO-Filament-Dimensional-Accuracy-Cardboard/dp/B0BM7446JH/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY)), and the stimated cost to 3D print the pieces if you give the material to a workshop is between 40 - 60 USDs.
+On one hand, with only 3D print, you may need between 750 gr to 1500 gr according how to specify to print the pieces. The cost of a 1Kg of PLA is 16.99 USB ([White PLA of ELEGOO](https://www.amazon.com/ELEGOO-Filament-Dimensional-Accuracy-Cardboard/dp/B0BM7446JH/ref=sr_1_1_sspa?sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY)), and the estimated cost to 3D print the pieces if you give the material to a workshop is between 20 - 40 USDs.
 
-On the other hand, if we cut the platforms and walls from MDF (wood) with laser, it can be used 1 m² of material with a stimated cost of [45 USDs](https://articulo.mercadolibre.com.co/MCO-619715581-lamina-tabla-madera-mdf-50-x-50-cm-x-5-unidades-_JM?searchVariation=83367775807#polycard_client=search-nordic&searchVariation=83367775807&position=39&search_layout=stack&type=item&tracking_id=4c45ce1a-0ed3-4007-afe6-bcfa04d6356b) and a process of cutting with a cost of 40 USDs, it leaves only to print almost 300 gr.
+On the other hand, if we cut the platforms and walls from MDF (wood) with laser, it can be used 1 m² of material with a stimated cost of [45 USDs](https://articulo.mercadolibre.com.co/MCO-619715581-lamina-tabla-madera-mdf-50-x-50-cm-x-5-unidades-_JM?searchVariation=83367775807#polycard_client=search-nordic&searchVariation=83367775807&position=39&search_layout=stack&type=item&tracking_id=4c45ce1a-0ed3-4007-afe6-bcfa04d6356b) and a process of cutting with a cost of 40 USD, it leaves only to print almost 300 gr.
 
 ## Recommendations
 
@@ -340,7 +341,7 @@ If you want you check the connections of the motors, you can go to [DC Motor JGA
 
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 014</b>
-  <p>Let's move on to the caster wheel, prepare your 1" caster wheel, four M4 hex standoffs female-male (better if they are not plastic), four M4 x 6 mm socket head screws, four M4 nuts, four M4 lock washers and four M4 flat washers. There is the possibility to exchange the M4 components into M3 if you do not have them. However, this implies to double up the number of flat washers.</p>
+  <p>Let's move on to the caster wheel, prepare your 1" caster wheel, four M4 hex standoffs female-male x 20 mm (better if they are not plastic), four M4 x 6 mm socket head screws, four M4 nuts, four M4 lock washers and four M4 flat washers. There is the possibility to exchange the M4 components into M3 if you do not have them. However, this implies to double up the number of flat washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P014.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
