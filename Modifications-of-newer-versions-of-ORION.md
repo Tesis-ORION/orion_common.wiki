@@ -28,7 +28,7 @@ Follow the next steps:
 
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 01</b>
-  <p>The change is required as when connecting the RPi, the voltage has a huge change and cannot maintain the nominal 11.1 V of the 18650 batteries on the configuration presented previously. So, start by taking off the regulator wall.</p>## Integrating battery energy level system
+  <p>The change is required as when connecting the RPi, the voltage has a huge change and cannot maintain the nominal 11.1 V of the 18650 batteries on the configuration presented previously. So, start by taking off the regulator wall.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A001.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -73,192 +73,195 @@ Go to [Index](#index).
 
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 1</b>
-  <p>Info...</p>
+  <p>Prepare the battery stack support, and eight spacers M3 hex standoffs (4 of 10 mm and 4 of 20 mm). If you do not have a support, you can print a footprint and cut it on cardboard, reinforcing with insulate tape.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A009.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 2</b>
-  <p>Info...</p>
+  <p>Mount the spacers, like shown in photo below. If the structure seems to be weak. Add flat washers to both sides of battery platform.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A010.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 3</b>
-  <p>Info...</p>
+  <p>Prepare four M3 x 10 mm button head screw, four washers, four nuts and two B18650 x 3 battery holder.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A011.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 4</b>
-  <p>Info...</p>
+  <p>Place the battery holders on the platform. Make sure they are tight.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A012.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 5</b>
-  <p>Info...</p>
+  <p>Prepare the BMS, glue it to the platform and weld the output cables if you haven't.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A013.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 6</b>
-  <p>Info...</p>
+  <p>Prepare cable that allows a curret flow of more that 5A, and also keep near your tools to weld.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A014.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 7</b>
-  <p>Info...</p>
+  <p>Let's start by making the GND connection on both battery stacks. For this make sure, pass the cable through the holes of the stack, weld it on both sides (preventing to use too much space on the battery side as it may not fit later) and check continuity with a DVM.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A015.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 8</b>
-  <p>Info...</p>
+  <p>Extend the cables and check the proper size to connect them to the 0 V place of the BMS.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A016.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 9</b>
-  <p>Info...</p>
+  <p>Weld, then secure continuity.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A017.jpg" width="400"/><br/>
 </div>
+
+**NOTE:** Do not place the batteries while the stack is hot, as this may ignite the batteries.
+
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 10</b>
-  <p>Info...</p>
+  <p>Prepare more cable for the other connections.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A018.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 11</b>
-  <p>Info...</p>
+  <p>Weld the connections at the 4.2 V point as shown in the image below.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A019.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 12</b>
-  <p>Info...</p>
+  <p>Then weld the pair to the BMS module at 4.2 V too.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A020.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 13</b>
-  <p>Info...</p>
+  <p>After letting it to cool down, check that the voltage for the two batteries (or one placed) allows the voltage as displayed in the image below. Take the batteries out after the test.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A021.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 14</b>
-  <p>Info...</p>
+  <p>Prepare cable for the third connection.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A022.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 15</b>
-  <p>Info...</p>
+  <p>Weld the connection at 8.4 V in the battery holders.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A023.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 16</b>
-  <p>Info...</p>
+  <p>Weld the connection at the 8.4 V connection on the BMS.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A024.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 17</b>
-  <p>Info...</p>
+  <p>Review that there is no short circuit and that all the welded components will keep in place. </p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A025.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 18</b>
-  <p>Info...</p>
+  <p>After the weld is cold again, check the batteries at this point by inserting them. After the tests... remove them as there is more to weld.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A026.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 19</b>
-  <p>Info...</p>
+  <p>Prepare the fourth pair of cable of the battery stack, then weld it as done with the previous steps in the 12.6 V zone.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A027.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 20</b>
-  <p>Info...</p>
+  <p>Before moving on, do not forget to cut and insulate the original cables of the stack of batteries.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A028.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 21</b>
-  <p>Info...</p>
+  <p>Make test with all the batteries and partial arrangements to test voltage and continuity. As ORION consumes a lot of energy, if one battery or one part of the stack do not work, then the robot won't work either.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A029.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 22</b>
-  <p>Info...</p>
+  <p>With the help of insulate tape, organize the cables and keep them in position.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A030.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 23</b>
-  <p>Info...</p>
+  <p>Prepare the second floor's battery holders.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A031.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 24</b>
-  <p>Info...</p>
+  <p>Then prepare fragments of cable to connect the second with the first floor. You will require six cables of 4 cm and six cables 8 - 10 cm.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A032.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 25</b>
-  <p>Info...</p>
+  <p>Start by welding the 0V points on the battery stacks.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A033.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 26</b>
-  <p>Info...</p>
+  <p>Prepare more cable for the next connection that will be at 8.4 V.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A034.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 27</b>
-  <p>Info...</p>
+  <p>Weld them and check continuity with a DVM.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A035.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 28</b>
-  <p>Info...</p>
+  <p>Prepare a pair of longer cables.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A036.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 29</b>
-  <p>Info...</p>
+  <p>Weld the pair to the 4.2 V section of the battery holder.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A037.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 30</b>
-  <p>Info...</p>
+  <p>Prepare other pair of cables and weld it to the 12.6 V section on the battery holders.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A038.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 31</b>
-  <p>Info...</p>
+  <p>Ensure the original cables in position and insulate them.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A039.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 32</b>
-  <p>Info...</p>
+  <p>Prepare the battery holder platform with four M3 x 12 mm button head screw, four flat washers and four nuts.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A040.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 33</b>
-  <p>Info...</p>
+  <p>Add the battery stacks to the platform, and tighten the screws.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A041.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 34</b>
-  <p>Info...</p>
+  <p>Prepare 2 M3 x 16 Button Head Screws to help (temporal) to keep in place the stack.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A042.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 35</b>
-  <p>Info...</p>
+  <p>Add the two screws</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A043.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 36</b>
-  <p>Info...</p>
+  <p>Weld the 0V and 8.4 connections as shown in the image below, then take off the two screws.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A044.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 37</b>
-  <p>Info...</p>
+  <p>Then weld the other side, the reason this cables are longer is to ensure you can open the battery stack to access the down batteries.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A045.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 38</b>
-  <p>Info...</p>
+  <p></p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A046.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
