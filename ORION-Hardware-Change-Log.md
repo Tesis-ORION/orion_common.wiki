@@ -8,15 +8,29 @@ Oriented to the early development of the concept/idea of the robot. Shown as fol
 
 - **0.0.x:** Represents the first sketches and drawings of the robot.
   - **0.0.1:** Represent the brainstorming process designs.
+
+![brainstorming](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/10.png)
+
   - **0.0.2:** Oriented to the 3 prototype detailed drawing after the teams debate.
   - **0.0.3:** Considers the winner of the selection and validation (with members of RAS Javeriana).
+
+![winner](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/15.png)
+
   - **0.0.4:** Re-draw of the winner, considering the changes suggested.
+
+![winner_mod](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/21.jpg)
+
 - **0.1.x:** Represent the first non-functional prototype of the robot, made with paper to illustrate the structure decided.
   - **0.1.1:** Only have one iteration, as it was unable to modify later.
 - **0.2.x:** The cardboard non-functional prototypes to illustrate the concepts to the director and co-director of the thesis, in order to validate concept.
   - **0.2.1:** The early design of the pieces and attempts to replicate the final sketch. 
   - **0.2.2:** First full design in cardboard, to validate with the teammates, members of RAS Javeriana and the director of the thesis.
+
+![cardboard_first](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/19.png)
+
   - **0.2.3:** Final cardboard prototype with the suggestions implemented.
+
+![cardboard_final](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/22.jpg)
 
 ## Version 1.x.x
 
@@ -24,24 +38,58 @@ The real development of a functional robot with ROS 2 Jazzy, oriented to descrip
 
 - **1.0.x:** Oriented to the CAD development of the robot in FreeCAD.
   - **1.0.0:** The first design of the robot components, included the adaptions of the electronic and mechanical components with the first iterations of the custom parts.
+
+![electronic_components](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/23.png)
+![mechanic_components](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/25.png)
+
   - **1.0.1:** Re-design of the elements of the robot to make them more modular, mostly focused on the spacers and platforms.
+
+![custom_components](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/26.png)
+
   - **1.0.2:** Partial assemblies of ORION on Assembly2 Add-On of FreeCAD to experiment with the robot tolerances and placements.
+
+![partial_assem](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/29.png)
+
   - **1.0.3:** Failed full assembly made on Assembly2 Add-On after several crashes due to the complexity of the model.
+
+![failed_assem](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/27.png)
+
   - **1.0.4:** Failed full assembly made on Assembly3 Add-On after experimenting the same issues of the robot, even with less components.
   - **1.0.5:** Failed full assembly made on Assembly4 Add-On after having even more crash than before.
   - **1.0.6:** Final experiments with FreeCAD partial assemblies to test all the robot components placements.
 - **1.1.x:** After many problems with FreeCAD, the next step was to take advantage of URDF and the description models, to move toward the development of the robot.
   - **1.1.0:** Export of the meshes of the robot, and first plain URDF assembly.
+
+![rviz_first](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/33.png)
+
   - **1.1.1:** Modification and full refactor of the URDF to make it modular by using macros, mainly focused on level and component structures.
+
+![model_desc](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/37.png)
+
   - **1.1.2:** Adding joints with full definitions, expanding inertial and mass of the models, and fixing minor displacements.
   - **1.1.3:** Modifications of the base platform (in FreeCAD and then mesh update) to change position of the first floor components.
+
+![walls](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/38.png)
+
   - **1.1.4:** Modifications of last floor, mainly focused on screen and screen support.
   - **1.1.5:** Adding modularity with params/args for cameras, raspberry pi, arms and colors.
 - **1.2.x:** Once the model was ready, the simulation was near. This versioning represents the steps made on GZ Harmonic to make a fully functional robot.
   - **1.2.0:** First exports of the URDF model to GZ, to check collisions and material display.
-  - **1.2.1:**First integration of GZ plugin for actuators, worked for passive controllers for caster wheel and failed for both differential controller and joint position controller for arms.
+
+![first_gz](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/45.png)
+
+  - **1.2.1:** First integration of GZ plugin for actuators, worked for passive controllers for caster wheel and failed for both differential controller and joint position controller for arms.
+
+![second_gz](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/46.png)
+
   - **1.2.2:** Changed of plugins of actuators, modified URDF to prevent certain collisions and updated the params to make work the actuators. Also included the joint position broadcaster.
+
+![actuators_gz](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/58.png)
+
   - **1.2.3:** Inclusion of sensors to the robot, mainly focused on cameras, LIDAR and IMU.
+
+![sensors_gz](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/51.png)
+
   - **1.2.4:** Added modularity of the sensors and actuators based on the params previously described for cameras and arms.
   - **1.2.5:** Inclusion of noise models and update params of the different cameras, based on the camera's datasheets.
   - **1.2.6:** Modification of first floor with the help of FreeCAD and description model, after some balance improvements were required.
@@ -51,6 +99,9 @@ The real development of a functional robot with ROS 2 Jazzy, oriented to descrip
   - **1.2.10:** Added option to select between native GZ plugins or ros2_control for actuators.
   - **1.2.11:** Included custom worlds for test and added a param to select a world.
   - **1.2.12:** Implemented ros_gz_bridges to communicate the simulation with the ROS ecosystem.
+
+![gz_bridge_rviz](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/65.png)
+
   - **1.2.13:** Fixed tfs for sensors after visualizing info on RViz2.
   - **1.2.14:** Adding different configs of visualization for the various configurations of the robot.
   - **1.2.15:** Fixes on odometry after checking that some changes displaced the base_link, bad inertia and collisions mismatch.
@@ -58,6 +109,9 @@ The real development of a functional robot with ROS 2 Jazzy, oriented to descrip
   - **1.3.0:** First assembly of the robot, where some notes were taken to talk about the mechanical changes required and the first iterations on how to really build the robot.
   - **1.3.1:** Updated the description and models according the errors on the real robot and proceed to generate partial assemblies to check the robot integrity with the changes, mainly used laser cut of MDF (wood).
   - **1.3.2:** The first documented robot for building process and the first to integrate movement tests.
+
+![brainstorming](https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.3.2_com/P243.jpg)
+
 - **1.4.x:** The second prototype of the robot, mainly managed as partial modifications of the 1.3.2.
   - **1.4.0:** Focused on a re-factor of the power supply system of the robot, ending up on a stack of 12 rechargeable 18650 batteries.
   - **1.4.1:** Replaced the cable and wire connections to make sure enough power is reaching the components.
