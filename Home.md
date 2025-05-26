@@ -1,62 +1,63 @@
-# 🤖 Proyecto ORION – Robot de bajo costo para interacción humano-robot en ROS 2
+# 🤖 ORION Project – Low-Cost Robot for Human-Robot Interaction in ROS 2
 
-Bienvenido a la wiki del proyecto **ORION**: un robot económico, modular y extensible diseñado para aplicaciones de **Interacción Humano-Robot (HRI)** sobre el ecosistema **ROS 2 Jazzy**.
-ORION combina múltiples tecnologías como ROS 2, **GZ Sim**, **µ-ROS**, **visión por computador (CV)** e **inteligencia artificial (IA)**, ofreciendo una plataforma robusta y educativa para universidades, centros de investigación y entusiastas de la robótica.
-
----
-
-## 🗂️ Sobre esta wiki
-
-Esta wiki está pensada para guiarte a través de la **construcción**, **versionado**, **despliegue**, y **personalización** de ORION.
-Aquí encontrarás información técnica, guías paso a paso, simulaciones, hardware abierto y documentación detallada de cada componente del robot.
-
-> Ya sea que quieras simular, montar el robot o expandirlo con tus propios módulos, este es el lugar para comenzar.
+Welcome to the **ORION** project wiki: a low-cost, modular, and extensible robot designed for **Human-Robot Interaction (HRI)** applications within the **ROS 2 Jazzy** ecosystem.  
+ORION combines multiple technologies like ROS 2, **GZ Sim**, **µ-ROS**, **Computer Vision (CV)**, and **Artificial Intelligence (AI)**, offering a robust and educational platform for universities, research centers, and robotics enthusiasts.
 
 ---
 
-## 🧠 [orion_common](https://github.com/Tesis-ORION/orion_common/tree/control_dev) – Funcionalidades mínimas del sistema
+## 🗂️ About this Wiki
 
-Este repositorio incluye los paquetes esenciales que permiten que ORION funcione tanto en simulación como en hardware real.
+This wiki is designed to guide you through the **construction**, **versioning**, **deployment**, and **customization** of ORION.  
+Here you'll find technical information, step-by-step guides, simulations, open hardware, and detailed documentation of every robot component.
 
+> Whether you're looking to simulate, build the robot, or expand it with your own modules — this is the place to start.
 
-| 📦 Paquete               | Descripción                                                                                                    |
+---
+
+## 🧠 [orion_common](https://github.com/Tesis-ORION/orion_common/tree/control_dev) – Core System Functionality
+
+This repository includes the essential packages that allow ORION to operate in both simulation and real hardware environments.
+
+| 📦 Package               | Description                                                                                                    |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------- |
-| [orion](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion)             | Meta-paquete que agrupa los paquetes base para facilitar compilación y despliegue.                             |
-| [orion_base](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_base)       | Nodo principal del robot base: incluye la lógica de odometría, control diferencial y publicación de `tf`.      |
-| [orion_bringup](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_bringup)     | Scripts y launch files para arrancar el robot en simulación o en hardware físico con un solo comando.          |
-| [orion_control](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_control)     | Integración con [ros2_control](https://control.ros.org/) y drivers personalizados para motores y actuadores. |
-| [orion_description](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_description) | Modelos URDF/XACRO del robot, sensores, frames, mallas y definiciones de `robot_state_publisher`.              |
-| [orion_docker](https://chatgpt.com/c/682ba4fb-3438-8012-8661-1d6711567554#)      | Archivos y scripts para construir contenedores Docker listos para correr la plataforma con ayuda de DevContainers.             |
-| [orion_utils_py](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_utils_py)    | Herramientas auxiliares en Python: manejo de configuraciones, visualización y cálculos útiles.                 |
+| [orion](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion)             | Meta-package that groups the core packages to simplify compilation and deployment.                              |
+| [orion_assets](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_assets)             | Directory that contains the original FreeCAD model files of there robot, and the manufacturing files for 3D print and laser cut                              |
+| [orion_base](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_base)       | Main node for the robot base: includes odometry logic, differential control, and `tf` publishing.               |
+| [orion_bringup](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_bringup)     | Scripts and launch files to start the robot in simulation or on real hardware with a single command.            |
+| [orion_control](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_control)     | Integration with [ros2_control](https://control.ros.org/) and custom drivers for motors and actuators.          |
+| [orion_description](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_description) | URDF/XACRO robot models, sensors, frames, meshes, and `robot_state_publisher` definitions.                      |
+| [orion_docker](https://chatgpt.com/c/682ba4fb-3438-8012-8661-1d6711567554#)      | Dockerfiles and scripts to build ready-to-run Docker containers using DevContainers.                            |
+| [orion_utils_py](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_utils_py)    | Auxiliary Python tools: configuration management, visualization, and useful calculations.                       |
 
-> ⚙️ Este repositorio es el corazón funcional de ORION. Si estás comenzando, te recomendamos clonarlo primero y explorar cada uno de sus paquetes.
+> ⚙️ This repository is the functional heart of ORION. If you're getting started, we recommend cloning it first and exploring each of its packages.
 
 ---
 
-## 🧰 Otras herramientas del proyecto
+## 🧰 Other Project Tools
 
-Además del núcleo funcional, ORION integra herramientas adicionales que extienden sus capacidades hacia la HRI, el mapeo, la navegación, y la comunicación multimodal.
+In addition to the core system, ORION integrates supplementary tools that extend its capabilities in HRI, mapping, navigation, and multimodal communication.
 
-| 📦 Repositorio             | Descripción                                                                                                                                                  |
+| 📦 Repository             | Description                                                                                                                                                  |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [emotion_detector](https://github.com/Tesis-ORION/emotion_detector)    | Módulo de detección de emociones en tiempo real usando visión por computadora y CNNs. Permite al robot adaptar su comportamiento según la emoción percibida. |
-| [orion_chat](https://github.com/Tesis-ORION/orion_chat)          | Integración de STT (speech-to-text), TTS (text-to-speech) y modelos de IA para permitir conversaciones naturales con el usuario.                             |
-| [orion_tools](https://github.com/Tesis-ORION/orion_tools/tree/dev)         | Conjunto de herramientas y configuraciones para navegación (`nav2`), SLAM (`slam_toolbox`, `cartographer`) y teleoperación por teclado o joystick.           |
-| [orion_web_interface](https://github.com/Tesis-ORION/orion_web_interface) | Interfaz web para monitoreo, visualización y control remoto del robot vía WebSockets.                                                           |
-| [audio_messages](https://github.com/Tesis-ORION/audio_messages)     | Tipos de mensajes personalizados para transmitir texto y audio dentro del sistema ROS 2.                                                                     |
-| [depth_ydlidar_os30a](https://github.com/Tesis-ORION/Depth_ydlidar_os30a) | Driver y configuración para el LIDAR OS30A, con soporte para generación de nube de puntos y mapeo 2D.                                                        |
-| [depth_maixsense](https://github.com/Tesis-ORION/depth_maixsense_a010)     | Nodo para la cámara MaixSense A010, compatible con ROS 2 para capturar profundidad y video RGB.                                                              |
-| [depth_orbbec_astra](https://github.com/Tesis-ORION/depth_orbbec_astra)  | Driver para la cámara Astra S de Orbbec, compatible con ROS 2 Jazzy e ideal para visión en HRI.                                                                    |
+| [emotion_detector](https://github.com/Tesis-ORION/emotion_detector)    | Real-time emotion detection module using CV and CNNs. Enables the robot to adapt its behavior based on perceived emotions.              |
+| [orion_chat](https://github.com/Tesis-ORION/orion_chat)          | Integration of STT (speech-to-text), TTS (text-to-speech), and AI models to allow natural conversations with users.                                 |
+| [orion_tools](https://github.com/Tesis-ORION/orion_tools/tree/dev)         | Toolset and configurations for navigation (`nav2`), SLAM (`slam_toolbox`, `cartographer`), and teleoperation via keyboard or joystick.              |
+| [orion_web_interface](https://github.com/Tesis-ORION/orion_web_interface) | Web interface for monitoring, visualization, and remote control of the robot via WebSockets.                                                         |
+| [audio_messages](https://github.com/Tesis-ORION/audio_messages)     | Custom ROS 2 message types for transmitting text and audio within the system, mainly related with ORION chat applications.                                                                        |
+| [depth_ydlidar_os30a](https://github.com/Tesis-ORION/Depth_ydlidar_os30a) | Driver and configuration for the OS30A LIDAR, for depth image and cloud points..                                                      |
+| [depth_maixsense](https://github.com/Tesis-ORION/depth_maixsense_a010)     | Node for the MaixSense A010 camera, compatible with ROS 2 to capture depth video.                                                            |
+| [depth_orbbec_astra](https://github.com/Tesis-ORION/depth_orbbec_astra)  | Driver for the Orbbec Astra S camera, ROS 2 Jazzy-compatible to get RGBD videos.                                                  |
+| [orion_gz](https://github.com/Tesis-ORION/orion_gz/tree/dev)                      | GZ Sim configuration and model for using ORION in simulation when you do not have the real robot.                                |
 
-> 🚀 Estos módulos pueden utilizarse de forma independiente o integrada con [orion_common](https://github.com/Tesis-ORION/orion_common/tree/control_dev) para dotar a ORION de capacidades avanzadas de percepción y comunicación.
+> 🚀 These modules can be used independently or integrated with [orion_common](https://github.com/Tesis-ORION/orion_common/tree/control_dev) to equip ORION with advanced perception and communication abilities.
 
 ---
 
-## 🧭 ¿Por dónde empezar?
+## 🧭 Where to Start?
 
-1. 👉 Revisa la sección [orion_common](https://github.com/Tesis-ORION/orion_common/tree/control_dev) para conocer los fundamentos.
-2. 👉 Consulta el hardware en la [wiki de montaje](https://github.com/Tesis-ORION/orion_common/wiki/Building-your-own-ORION-robot) para ensamblar tu ORION.
-3. 👉 Usa [orion_bringup](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_bringup) para lanzar la simulación o ejecución en físico.
-4. 👉 Explora los paquetes adicionales según tus intereses (SLAM, voz, emociones...).
+1. 👉 Check the [orion_common](https://github.com/Tesis-ORION/orion_common/tree/control_dev) section to learn the fundamentals.
+2. 👉 Review the hardware in the [build wiki](https://github.com/Tesis-ORION/orion_common/wiki/Building-your-own-ORION-robot) to assemble your ORION.
+3. 👉 Use [orion_bringup](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_bringup) to launch simulation or real execution.
+4. 👉 Explore the additional packages based on your interests (SLAM, voice, emotions…).
 
 ---
