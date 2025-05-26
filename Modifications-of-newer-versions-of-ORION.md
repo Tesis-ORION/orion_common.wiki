@@ -1,6 +1,6 @@
 # Modifications of newer versions of ORION
 
-This Wiki page is oriented for compiling some changes that can be made to version 1.3.2 in order to improve the development, construction and energy capacities of the robot. Currently, under the changes made for hardware version 1.5.1 
+This Wiki page is oriented for compiling some changes that can be made to version 1.3.2 in order to improve the development, construction and energy capacities of the robot. Currently, under the changes made for later versions. Currently, based on the 1.6.3.
 
 ## Index
 
@@ -11,6 +11,7 @@ You can find the next information:
 - [Assembling the 12 x 18650 battery stack](#assembling-the-12-x-18650-battery-stack)
 - [Adding two caster wheels](#adding-two-caster-wheels)
 - [Integrating battery energy level system](#integrating-battery-energy-level-system)
+- [Integrating a mic to the system](#integrating-a-mic-to-the-system)
 
 ## Replacing the regulator LM2596
 
@@ -18,6 +19,12 @@ You can find the next information:
   <b>Note on regulator</b>
   <p>The LM2596 can be easily changed to the XH-M404 regulator as shown in the image below. Just consider that the regulator may just use the two upper holes for the screws of the regulator support.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A053.jpg" width="400"/><br/>
+</div>
+
+<div style="display: inline-block; text-align: center; margin: 10px;">
+  <b>Additional view</b>
+  <p>Change of regulator</p>
+  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A061.jpg" width="400"/><br/>
 </div>
 
 Go to [Index](#index).
@@ -261,57 +268,61 @@ Go to [Index](#index).
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 38</b>
-  <p></p>
+  <p>Now, start final test on the battery connecting the twelve 18650 batteries on the model.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A046.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 39</b>
-  <p>Info...</p>
+  <p>Make sure to validate each voltage point has the required value of voltage and that this applies for the group and the individual battery holders.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A047.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 40</b>
-  <p>Info...</p>
+  <p>After the test, proceed to insulate the connections with insulate tape.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A048.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 41</b>
-  <p>Info...</p>
+  <p>If you note that the space between the batteries stack is bigger than 20 mm and the spacers are too short. Add more spacers to reach the distance required.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A049.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 42</b>
-  <p>Info...</p>
+  <p>Approximately, the distance is between 26 mm to 36 mm. Make sure that all the battery stack isn't higher than 80 mm, otherwise it won't fit on the robot.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A050.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 43</b>
-  <p>Info...</p>
+  <p>Prepare six M3 x 6 mm screw and six flat washers, then place the battery stack.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A051.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 44</b>
-  <p>Info...</p>
+  <p>As suggested above, if you see it is unstable, be careful and add flat washers.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A052.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 45</b>
-  <p>Info...</p>
+  <p>Make test with the robot and ensure it is capable to power it on.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A053.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 46</b>
-  <p>Info...</p>
+  <p>Then place, the battery stack on the robot, ensure to add the nut and washers. Here you are done with the change, end up by placing the walls, the switch and ensuring all is in place.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A054.jpg" width="400"/><br/>
 </div>
-
-
 
 Go to [Index](#index).
 
 ## Adding two caster wheels
 
-Will be added in the future
+You can now add two caster wheel as the robot may have equilibrium problems, mainly if the battery stack is not well placed. You can add them as shown in the image below.
+
+<div style="display: inline-block; text-align: center; margin: 10px;">
+  <b>Step 1</b>
+  <p>Two caster wheel demo</p>
+  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A062.jpg" width="400"/><br/>
+</div>
 
 ## Integrating battery energy level system
 
@@ -328,6 +339,17 @@ If you can acquire a Battery indicator for 18650 x 3 series batteries, you can i
   <b>Step 2</b>
   <p>Add the connector to the ON position, and you can have feedback on your battery.</p>
   <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A060.jpg" width="400"/><br/>
+</div>
+
+## Integrating a mic to the system
+
+With the model changes of the screen you can now use a microphone on the robot, as illustrated on the next picture.
+
+</div>
+<div style="display: inline-block; text-align: center; margin: 10px;">
+  <b>Note on microphone</b>
+  <p>Adding microphone to the robot.</p>
+  <img src="https://github.com/Tesis-ORION/orion_common/blob/main/docs/V1.5.1_com/A063.jpg" width="400"/><br/>
 </div>
 
 Go to [Index](#index).
