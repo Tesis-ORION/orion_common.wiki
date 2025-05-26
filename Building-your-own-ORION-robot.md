@@ -16,6 +16,7 @@ Here you can find the collection of resources to build your own ORION robot:
   - [Optional materials](#optional-materials-and-components).
 - [Costs](#costs)
 - [Recommendations](#recommendations).
+- [Electronics and schematics](#electronics-and-schmatics).
 - [Steps for construction](#steps-for-construction).
 - [Results](#results).
 - [Additional notes](#additional-notes).
@@ -275,6 +276,42 @@ Go to [Index](#index)
 4. All the pieces (platforms, spacers, supports and walls) can be 3D printed with PLA or PETG. But if you prefer so, you can use cut the platforms and walls with laser.
 
 Go to [Index](#index)
+
+## Electronics and schematics
+
+Ahead you can find the instructions of assembly of the robot. However, you may get lost with the electronics, that is the reason that you can check them in this lesson.
+
+### High level connections
+
+Relates the connections to all the elements and how they are distributed.
+
+![High Level Connections](https://github.com/Tesis-ORION/orion_common/blob/main/docs/schematics/diagram_high_level_connections.png)
+
+### Stack battery diagram
+
+Indicates the distribution of the 18650 batteries, while also illustrating the connection to the BMS and the regulator.
+
+![BMS_and_18650](https://github.com/Tesis-ORION/orion_common/blob/main/docs/schematics/diagram_stack_page-0001.jpg)
+
+### ESP32 for actuators connection
+
+Presents the connection of the DC motors, driver and servos to the ESP32 of the first floor of the robot.
+
+![1_esp32](https://github.com/Tesis-ORION/orion_common/blob/main/docs/schematics/diagram_esp32_1_page-0001.jpg)
+
+### ESP32 for interaction
+
+Shows the connection of the touch sensor and the screen to the ESP32 located on the fourth floor of the robot.
+
+![2_esp32](https://github.com/Tesis-ORION/orion_common/blob/main/docs/schematics/diagram_esp32_2_page-0001.jpg)
+
+### Additional notes on Electronics
+
+- The high level diagram was made on [Canva](https://www.canva.com/), and the Schmatics diagram were made with [KiCAD](https://www.kicad.org/)
+- The ESP32 Doit Model was taken from [doit-esp32-devkit-kicad by davidkleymann @ Github](https://github.com/davidkleymann/doit-esp32-devkit-kicad)
+- The screen module was taken from [Symbol for ILI9341 @ Forum KiKad](https://forum.kicad.info/t/symbol-for-ili9341-320x240-lcd-with-touch/39123/2)
+- The touch sensors, DC motors and regulator were made by the authors of this repository, it is just a illustrative connection model without footprint or CAD render.
+- If you require a more detailed view, you can check the PDFs at [schematics](https://github.com/Tesis-ORION/orion_common/tree/main/docs/schematics) directory.
 
 ## Steps for construction
 
