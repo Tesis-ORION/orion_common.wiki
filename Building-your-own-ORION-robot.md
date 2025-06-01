@@ -16,7 +16,7 @@ Here you can find the collection of resources to build your own ORION robot:
   - [Optional materials](#optional-materials-and-components).
 - [Costs](#costs)
 - [Recommendations](#recommendations).
-- [Electronics and schematics](#electronics-and-schmatics).
+- [Electronics and schematics](#electronics-and-schematics).
 - [Steps for construction](#steps-for-construction).
 - [Results](#results).
 - [Additional notes](#additional-notes).
@@ -304,10 +304,17 @@ Presents the connection of the DC motors, driver and servos to the ESP32 of the 
 Shows the connection of the touch sensor and the screen to the ESP32 located on the fourth floor of the robot.
 
 ![2_esp32](https://github.com/Tesis-ORION/orion_common/blob/main/docs/schematics/diagram_esp32_2_page-0001.jpg)
+### Warning on batteries
+
+After reading and making some experiments on the battery stacks, we would like to warn the usage of certain models.
+
+As mentioned by [oepngreenenergy @ Instructables](https://www.instructables.com/DIY-Professional-18650-Battery-Pack/) and [DanykCZ](https://danyk.cz/test18650_en.html), there are some 18650 batteries that may malfunction and are re-labeled to sold cheaper, for example, market companies with "Fire" in its name.
+
+ORION with RPi4 is intended to work with 18650 batteries that can manage at least 2200 mA and ORION with RPi5 is intended to work with batteries of 3500 mA, so the stack (four paralell of three series) allow the proper function of the robot. Keep this in mind when buying your batteries for the robot, as this fail was the problem of the ORION 1.3.2 which is way you can find the change of batteries (red ones to blue ones) in [ORION stack changes](https://github.com/Tesis-ORION/orion_common/wiki/Modifications-of-newer-versions-of-ORION#assembling-the-12-x-18650-battery-stack).
 
 ### Additional notes on Electronics
 
-- The high level diagram was made on [Canva](https://www.canva.com/), and the Schmatics diagram were made with [KiCAD](https://www.kicad.org/)
+- The high level diagram was made on [Canva](https://www.canva.com/), and the Schematics diagram were made with [KiCAD](https://www.kicad.org/)
 - The ESP32 Doit Model was taken from [doit-esp32-devkit-kicad by davidkleymann @ Github](https://github.com/davidkleymann/doit-esp32-devkit-kicad)
 - The screen module was taken from [Symbol for ILI9341 @ Forum KiKad](https://forum.kicad.info/t/symbol-for-ili9341-320x240-lcd-with-touch/39123/2)
 - The touch sensors, DC motors and regulator were made by the authors of this repository, it is just a illustrative connection model without footprint or CAD render.
