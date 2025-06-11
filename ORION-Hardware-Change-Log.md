@@ -1,3 +1,5 @@
+![orion_versions](https://github.com/Tesis-ORION/orion_common/blob/main/docs/readmes/robots.jpg)
+
 The ORION hardware manifest a different versioning from the software and the packages. It is based on the nomenclature **x**.**y**.**z**, where **x** is the major version, **y** represents the notable changes and **z** is for the minor changes or fixes.
 
 According to this, let's present the ORION Change Log.
@@ -25,6 +27,7 @@ Oriented to the early development of the concept/idea of the robot. Shown as fol
 - **0.2.x:** The cardboard non-functional prototypes to illustrate the concepts to the director and co-director of the thesis, in order to validate concept.
   - **0.2.1:** The early design of the pieces and attempts to replicate the final sketch. 
   - **0.2.2:** First full design in cardboard, to validate with the teammates, members of RAS Javeriana and the director of the thesis.
+  - **0.2.6:** Final cardboard version to present at the final submission of the project.
 
 ![cardboard_first](https://github.com/Tesis-ORION/orion_common/blob/main/docs/memory/19.png)
 
@@ -121,6 +124,7 @@ The real development of a functional robot with ROS 2 Jazzy, oriented to descrip
   - **1.4.5:** Added the forward command controller to the servos.
   - **1.4.6:** Modifications on the params of the ros2_control to make it more proper for both, simulation and real robot.
   - **1.4.7:** Added second ESP32 program to use screen and touch sensors, with preliminary faces.
+  - **1.4.8:** Adding washers to MDF wall joints to prevent damages when tightening screws, reorganized cable management for RPi and USB devices.
 - **1.5.x:** A version that aimed to build a robot with fully 3D print structure.
   - **1.5.0:** Failed version after problems with the base platforms integrity.
 - **1.6.x:** A real achievement on the robot for a 3D printed version.
@@ -128,8 +132,18 @@ The real development of a functional robot with ROS 2 Jazzy, oriented to descrip
   - **1.6.1:** Replaced the USB-C charger and the connections to improve the current flow, it wasn't enough.
   - **1.6.2:** Re-connection of all the robot electronic components, wire changes and battery replacement of the stack to allow the robot to work.
   - **1.6.3:** Added microphone and CORAL for HRI applications, and tested energy consumption.
+  - **1.6.4:** Changed battery stack after discovery bad behavior with the batteries.
+  - **1.6.5:** Exploring additions to the stack in case of bad batteries.
 
+### Additional resources
 
+### The team
+
+![team_and_robots](https://github.com/Tesis-ORION/orion_common/blob/main/docs/readmes/the_team.jpg)
+
+### More about the project
+
+![poster_and_robots](https://github.com/Tesis-ORION/orion_common/blob/main/docs/readmes/robots_and_poster.jpg)
 ### Notes
 
-- The current versioning of the robot hardware covers from January 24th to May 26th.
+- The current versioning of the robot hardware covers from January 24th to Jun 11th.
