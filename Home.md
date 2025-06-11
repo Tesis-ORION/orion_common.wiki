@@ -1,5 +1,7 @@
 # 🤖 ORION Project – Low-Cost Robot for Human-Robot Interaction in ROS 2
 
+![orion_welcome](https://github.com/Tesis-ORION/orion_common/blob/main/docs/readmes/orion_hi.gif)
+
 Welcome to the **ORION** project wiki: a low-cost, modular, and extensible robot designed for **Human-Robot Interaction (HRI)** applications within the **ROS 2 Jazzy** ecosystem.  
 ORION combines multiple technologies like ROS 2, **GZ Sim**, **µ-ROS**, **Computer Vision (CV)**, and **Artificial Intelligence (AI)**, offering a robust and educational platform for universities, research centers, and robotics enthusiasts.
 
@@ -7,7 +9,7 @@ ORION combines multiple technologies like ROS 2, **GZ Sim**, **µ-ROS**, **Compu
 
 ## 🗂️ About this Wiki
 
-This wiki is designed to guide you through the **construction**, **versioning**, **deployment**, and **customization** of ORION.  
+This wiki is designed to guide you through the **constructionhttps://github.com/Tesis-ORION/orion_common/blob/main/docs/readmes/orion_hi.gif**, **versioning**, **deployment**, and **customization** of ORION.  
 Here you'll find technical information, step-by-step guides, simulations, open hardware, and detailed documentation of every robot component.
 
 > Whether you're looking to simulate, build the robot, or expand it with your own modules — this is the place to start.
@@ -57,7 +59,7 @@ In addition to the core system, ORION integrates supplementary tools that extend
 
 1. 👉 Check the [orion_common](https://github.com/Tesis-ORION/orion_common/tree/control_dev) section to learn the fundamentals.
 2. 👉 Review the hardware in the [build wiki](https://github.com/Tesis-ORION/orion_common/wiki/Building-your-own-ORION-robot) to assemble your ORION.
-3. 👉 Use [orion_bringup](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_bringup) to launch simulation or real execution.
+3. 👉 Use [orion_bringup](https://github.com/Tesis-ORION/orion_common/tree/control_dev/orion_bringup) to launch the real robot or use (orion_gz)[https://github.com/Tesis-ORION/orion_gz/tree/dev] to try the simulation.
 4. 👉 Explore the additional packages based on your interests (SLAM, voice, emotions…).
 
 ---
