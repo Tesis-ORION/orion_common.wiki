@@ -258,6 +258,12 @@ The optional elements, mainly refer to the cameras, you can select one from:
 | Astra S RGBD Camera                      |      89.97    |     1    |   89.97    | [Amazon](https://www.amazon.com/GFTVRCE-Somatosensory-Gesture-Recognition-Scanner/dp/B0C2H4QL5F/ref=sr_1_1?sr=8-1)                                                |
 | UOS30A RGBD Camera                       |     139.93    |     1    |   139.93   | [Amazon](https://www.amazon.com/WayPonDEV-OS30A-Binocular-Structured-Avoidance/dp/B0C9PMDKSJ)   |
 
+Additionally, if you are interested in AI applications on devices with constrained environments, you can try the CORAL TPU, which you can use to develop and optimize AI applications with Python and C++.
+
+| Name                                     | Unitary value | Quantity | Subtotal   | Link         |
+|------------------------------------------|---------------|----------|------------|--------------|
+| Coral USB Accelerator Coprocessor        |     91.99     |     1    |  91.99     | [Amazon](https://www.amazon.com/Accelerator-coprocessor-Raspberry-Embedded-Computers/dp/B0CDGT75SH/ref=sr_1_2?sr=8-2) |
+
 ### Processes
 
 As mentioned above, ORION can be build using 3D print processes and/or laser cut.
